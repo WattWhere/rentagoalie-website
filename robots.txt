@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rentagoalie.co.uk/sitemap.xml
