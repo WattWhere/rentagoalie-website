@@ -80,7 +80,7 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 
 ### 6. Requests and bookings
 
-6.1 A team can send a request for a goalie, either directly to a goalie or to every goalie who matches (the “Light the lamp”). Goalies who are interested can say “I’m Available”. Saying “I’m Available” is not a booking.
+6.1 A team can send a request for a goalie to every goalie who matches (the “Light the lamp”). Goalies who are interested can say “I’m Available”. Saying “I’m Available” is not a booking.
 
 6.2 The team then picks a goalie, and that goalie is asked to confirm. **A booking exists only when the chosen goalie confirms.** Offers can expire if the goalie does not answer in time.
 

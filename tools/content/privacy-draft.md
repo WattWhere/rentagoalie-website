@@ -32,7 +32,7 @@ This policy covers the Rent-A-Goalie app and the website at rentagoalie.co.uk. I
 | --- | --- | --- |
 | Account details | Email address, password (stored encrypted), whether you are a goalie or a team, sign-in times | You |
 | Date of birth | Used only to check you are 18 or over. **We do not store it.** We keep only a record that you passed the check. | You, at sign-up |
-| Profile | Display name, profile or team photo, sport (ice or inline), playing level, preferred session types | You |
+| Profile | Display name, profile or team photo, sport (ice or inline), playing level, years in goal, whether you have your own kit | You |
 | Location | Your postcode area (for example RG12, never your full postcode), travel distance, home rink, and the rinks or venue postcodes on requests | You. We turn postcode areas into approximate map points to work out distances. We do not track your device’s live location. |
 | Activity | “I’m available” responses, requests, offers, bookings, cancellations and reasons, and your pause and quiet-hours settings | You and your use of the app |
 | Post-game check | A team’s answers after a game: whether the goalie turned up and whether they stayed the whole session | Teams |
@@ -67,7 +67,7 @@ We do not sell your data, use it for advertising, or make decisions about you by
 
 ### 4. What other users can see
 
-- **Teams see** a goalie’s display name, photo and playing level, when the goalie matches or responds to their request.
+- **Teams see** a goalie’s display name, photo, playing level, years in goal and whether they have their own kit, when the goalie matches or responds to their request.
 - **Goalies see** a team’s name, photo and request details, including the rink or venue, date and time.
 - **Only the Rent-A-Goalie team sees** a team’s answers after a game about whether the goalie turned up and stayed the whole session. They are never shown to other users. There are no star ratings or reviews.
 - **Email addresses are never shown** to other users, with two exceptions. Once a booking is confirmed, the team and the goalie can each see the other’s sign-in email address, so they can contact each other about the game. In the Locker room, email addresses are shared when both sides agree.
