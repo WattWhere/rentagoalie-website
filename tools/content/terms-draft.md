@@ -18,7 +18,7 @@ Twelve points need a decision before these terms go live. The draft already take
 | # | Point | Draft position | Clause |
 | --- | --- | --- | --- |
 | 1 | Company details | Company name (RENTAGOALIE LTD) and number (17643083) are filled in. The registered office address is still a placeholder. Use a brand or virtual office address, because the stores may show it publicly. | 1 |
-| 2 | How 18+ is checked | Decided: date of birth required at sign-up and under-18s blocked. We can still ask for proof if there is a concern. The Privacy Policy must cover storing date of birth. | 3 |
+| 2 | How 18+ is checked | Decided: date of birth required at sign-up and under-18s blocked. We can still ask for proof if there is a concern. The date of birth is checked, not stored (see the Privacy Policy). | 3 |
 | 3 | Insurance for players | Users are *advised* to hold their own sports insurance or governing-body cover. Decided: advised to register with a governing body such as EIHA; not our responsibility. | 9 |
 | 4 | Company insurance | Decided: the terms make no promise that the company is insured. Worth a quick check with a broker or solicitor. | 13 |
 | 5 | Late cancellations | Goalies cannot withdraw within 8 hours of a confirmed game. Teams can cancel at any time but must give a reason. Confirm the 8-hour rule is the one you want written down. | 7 |
@@ -32,7 +32,7 @@ Twelve points need a decision before these terms go live. The draft already take
 
 ## Terms of Use
 
-*Last updated: \[DATE\]*
+*Last updated: 18 December 2026*
 
 ### 1. About us
 
@@ -40,7 +40,7 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 
 ### 2. Accepting these terms
 
-2.1 These terms apply to the Rent-A-Goalie mobile app, the website at rentagoalie.co.uk and any related service (together, the “**Service**”). When you create an account, you are shown a link to these terms and asked to agree to them and to our Community Guidelines. By creating an account or using the Service, you agree to them.
+2.1 These terms apply to the Rent-A-Goalie mobile app, the website at rentagoalie.co.uk and any related service (together, the “**Service**”). When you create an account, you are shown a link to these terms and asked to agree to them, including the community rules in clause 12. By creating an account or using the Service, you agree to them.
 
 2.2 Our [Privacy Policy](https://rentagoalie.co.uk/privacy) explains how we use your personal data. It is a separate document and does not form part of these terms.
 
@@ -64,7 +64,7 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 
 4.3 You are responsible for keeping your login details secure and for everything done through your account. Tell us straight away at support@rentagoalie.co.uk if you think someone else has used your account.
 
-4.4 A team account may be run by more than one person, such as an admin and organisers. The team admin is responsible for who they invite and for requests made on the team’s behalf.
+4.4 Each team account is run by one person, who is responsible for every request made from it and for the team’s details.
 
 ### 5. What Rent-A-Goalie does, and what it doesn’t
 
@@ -80,7 +80,7 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 
 ### 6. Requests and bookings
 
-6.1 A team can send a request for a goalie, either directly to a goalie or to every goalie who matches (the “Bat Signal”). Goalies who are interested can say “I’m Available”. Saying “I’m Available” is not a booking.
+6.1 A team can send a request for a goalie, either directly to a goalie or to every goalie who matches (the “Light the lamp”). Goalies who are interested can say “I’m Available”. Saying “I’m Available” is not a booking.
 
 6.2 The team then picks a goalie, and that goalie is asked to confirm. **A booking exists only when the chosen goalie confirms.** Offers can expire if the goalie does not answer in time.
 
@@ -92,7 +92,7 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 
 7.1 Teams can cancel a request or a confirmed booking in the app, and must give a reason.
 
-7.2 Goalies can withdraw from a confirmed booking in the app, giving a reason, **up to 8 hours before the session starts**. After that, please contact the team directly if something unavoidable happens.
+7.2 Goalies can withdraw from a confirmed booking in the app, giving a reason, **up to 8 hours before the session starts**. After that, you cannot withdraw in the app. If something unavoidable happens, email support@rentagoalie.co.uk as soon as you can.
 
 7.3 Repeated late cancellations, withdrawals or no-shows may affect your ratings or standing, and may lead to a warning, suspension or removal of your account.
 
@@ -108,7 +108,7 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 - offer or promise a goalie payment, a fee or any other reward for playing; or
 - arrange any of the above through the app and then move it elsewhere.
 
-8.3 A team may add a note such as “Ice fee covered by team” so the goalie knows they won’t be asked to pay. That is information only.
+8.3 Any rink or ice costs are for the team to sort out with the venue. A team may tell a goalie something like “Ice fee covered by team” so the goalie knows they won’t be asked to pay. That is information only.
 
 8.4 The app may show a reminder if you type wording that looks like a payment request, and may flag it for the Rent-A-Goalie team to review. Breaking this clause may lead to content being removed, a request being cancelled, a warning or suspension.
 

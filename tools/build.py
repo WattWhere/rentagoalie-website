@@ -16,7 +16,12 @@ import markdown
 
 SITE = "https://rentagoalie.co.uk"
 # While the legal text is still a draft, show a banner on those pages.
-LEGAL_DRAFT = True
+LEGAL_DRAFT = False
+# Placeholders still open in the legal text. Put the real value here once known.
+PENDING = {
+    r"\[REGISTERED OFFICE ADDRESS\]": "(address to be added before launch)",
+    r"\[ICO NUMBER\]": "(registration in progress)",
+}
 
 HEAD = """<!doctype html>
 <html lang="en-GB">
@@ -96,6 +101,8 @@ def legal(md_text, start_heading, title):
     # absolute links to our own site -> relative
     text = text.replace("https://rentagoalie.co.uk/privacy", "/privacy/")
     text = text.replace("https://rentagoalie.co.uk/terms", "/terms/")
+    for k, v in PENDING.items():
+        text = text.replace(k, v)
     html = markdown.markdown(text, extensions=["tables", "sane_lists"])
     # email addresses -> mailto links
     html = re.sub(r'(?<![\w@/:"])(support@rentagoalie\.co\.uk)', r'<a href="mailto:\1">\1</a>', html)

@@ -6,19 +6,17 @@ Dec 18, 2026 · @Kevin
 
 This draft privacy policy is for RENTAGOALIE LTD (company 17643083). It goes with the [Terms of Use draft](https://claude.ai/artifact/WuNmxvmVDXa7SFLYnVx1RX) and will be published at rentagoalie.co.uk/privacy. **It is not legal advice.** Have a solicitor or data-protection adviser check it before launch. No individual is named in it (DEC-068).
 
-| # | Point to confirm | Draft position |
+Only Kevin can supply items 1 and 2 below. Everything else has been resolved.
+
+| # | Still needed | Notes |
 | --- | --- | --- |
-| 1 | Registered office address | Placeholder. It must appear in the policy, so use a virtual office if you don’t want your home address shown. |
-| 2 | ICO registration | The company must pay the ICO data protection fee (usually £52 a year for a small company) before launch. Add the registration number once you have it. |
-| 3 | Database region | Written as the EU, as the brief said. Older planning docs said London. Confirm which region the live Supabase project uses. |
-| 4 | Crash reporting | Sentry was planned, but it is unclear if it is used. The draft lists it as “if used”. Remove it if it is not in the app. |
-| 5 | Retention periods | Taken from the technical plan: deleted accounts removed within 30 days, old request details after 12 months, notifications after 90 days. Confirm these match what the app does. |
-| 6 | Website analytics and cookies | The draft says the website uses only essential cookies and no analytics. Update it if the website adds analytics. |
-| 7 | Date of birth | The draft says it is checked at sign-up and not stored. Make sure the app really discards it. |
+| 1 | Registered office address | Required in section 1. Use a virtual office if you don’t want your home address shown. |
+| 2 | ICO registration number | Pay the ICO data protection fee (about £52 a year) and add the number to section 1. |
+| 3 | Retention for reports and support emails | Set at 2 years. Change it if you prefer another period. |
 
 ## Privacy Policy
 
-*Last updated: \[DATE\]*
+*Last updated: 18 December 2026*
 
 ### 1. Who we are
 
@@ -35,7 +33,7 @@ This policy covers the Rent-A-Goalie app and the website at rentagoalie.co.uk. I
 | Account details | Email address, password (stored encrypted), whether you are a goalie or a team, sign-in times | You |
 | Date of birth | Used only to check you are 18 or over. **We do not store it.** We keep only a record that you passed the check. | You, at sign-up |
 | Profile | Display name, profile or team photo, sport (ice or inline), playing level, preferred session types | You |
-| Location | Your postcode or area, travel distance, home rink, and the rinks or venue postcodes on requests | You. We turn postcodes into approximate map points to work out distances. We do not track your device’s live location. |
+| Location | Your postcode area (for example RG12, never your full postcode), travel distance, home rink, and the rinks or venue postcodes on requests | You. We turn postcode areas into approximate map points to work out distances. We do not track your device’s live location. |
 | Availability and activity | Availability, “I’m available” status, requests, offers, bookings, cancellations and reasons | You and your use of the app |
 | Ratings | Star ratings teams give goalies, and whether a goalie turned up and completed the session | Teams |
 | Safety records | Reports you make or that are made about you, blocks, moderation decisions and warnings | You, other users and the Rent-A-Goalie team |
@@ -65,6 +63,8 @@ Where we rely on legitimate interests, we have balanced our interests against yo
 
 We do not sell your data, use it for advertising, or make decisions about you by purely automated means that have legal or similarly significant effects. Matching is automated, but it only decides which goalies are told about a request.
 
+**Launch sign-up list.** If you email launch@rentagoalie.co.uk to hear when the app is out, we keep your email address and anything you write. We use it only to send you one message when the app launches. Our legal basis is your consent. We delete it after the launch message is sent, or sooner if you ask us to at support@rentagoalie.co.uk.
+
 ### 4. What other users can see
 
 - **Teams see** a goalie’s display name, photo, playing level, and average star rating with the number of ratings, when the goalie matches or responds to their request.
@@ -80,13 +80,13 @@ We use trusted service providers to run Rent-A-Goalie. They act on our instructi
 
 | Provider | What they do | Where data is held |
 | --- | --- | --- |
-| Supabase | Database, sign-in and photo storage | \[EU / UK region: confirm\] |
-| Resend | Sending sign-in and booking emails | EU (Ireland) |
+| Supabase | Database, sign-in and photo storage | European Union |
+| Resend | Sending sign-in and booking emails | European Union (Ireland) |
 | Expo | Delivering push notifications | United States |
 | Google (Firebase Cloud Messaging) and Apple (Push Notification service) | Delivering notifications to Android and Apple devices | United States and other countries |
-| Sentry (if used) | Crash and error reports | \[Confirm region\] |
-| \[Website host\] | Hosting rentagoalie.co.uk | \[Confirm\] |
-| 123 Reg | Our domain and support email forwarding | UK |
+| GitHub Pages (GitHub) | Hosting the website rentagoalie.co.uk | United States |
+| 123 Reg | Our domain name and DNS | United Kingdom |
+| ImprovMX | Forwarding emails sent to support@rentagoalie.co.uk | Outside the UK (see section 6) |
 
 We may also share data with the police, regulators or courts where the law requires it, or to protect someone’s safety. If the business is ever sold, your data may pass to the new owner, who must keep protecting it under this policy.
 
@@ -103,8 +103,8 @@ Some providers are based in, or can access data from, the United States or other
 | Request and booking details | 12 months after the session, then reduced to anonymous totals |
 | In-app notifications | 90 days |
 | Push tokens | Removed when you sign out or the token stops working |
-| Reports and moderation records | Up to \[2 years\] after the case closes, to keep users safe and prevent banned users from returning |
-| Support emails | Up to \[2 years\] |
+| Reports and moderation records | Up to 2 years after the case closes, to keep users safe and prevent banned users from returning |
+| Support emails | Up to 2 years |
 | Backups | Overwritten on our provider’s normal backup cycle |
 
 ### 8. Deleting your account
