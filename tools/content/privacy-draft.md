@@ -35,7 +35,7 @@ This policy covers the Rent-A-Goalie app and the website at rentagoalie.co.uk. I
 | Profile | Display name, profile or team photo, sport (ice or inline), playing level, preferred session types | You |
 | Location | Your postcode area (for example RG12, never your full postcode), travel distance, home rink, and the rinks or venue postcodes on requests | You. We turn postcode areas into approximate map points to work out distances. We do not track your device’s live location. |
 | Activity | “I’m available” responses, requests, offers, bookings, cancellations and reasons, and your pause and quiet-hours settings | You and your use of the app |
-| Ratings | Star ratings teams give goalies, and whether a goalie turned up and completed the session | Teams |
+| Post-game check | A team’s answers after a game: whether the goalie turned up and whether they stayed the whole session | Teams |
 | Safety records | Reports you make or that are made about you, blocks, moderation decisions and warnings | You, other users and the Rent-A-Goalie team |
 | Locker room | Team posts, “Get in touch” requests, and whether both sides agreed to share contact details | You and other users |
 | Device and notifications | Push notification token, device type, app version, notification settings | Your device |
@@ -52,7 +52,7 @@ We do not collect ID documents, payment details or special category data such as
 | Checking you are 18 or over | Contract and legitimate interests (keeping the service adult-only) |
 | Matching teams with goalies by sport, level and distance | Contract |
 | Sending push notifications and in-app alerts about requests, offers, bookings, cancellations and reminders | Contract |
-| Showing goalies’ star ratings to teams | Legitimate interests (helping teams choose reliable goalies) |
+| Checking that booked goalies turned up, to keep the service reliable and deal with repeated no-shows | Legitimate interests (keeping the service reliable) |
 | Handling reports and blocks, moderating content and keeping users safe | Legitimate interests, and legal obligations under the Online Safety Act 2023 |
 | Showing each side’s email address to the other once a booking is confirmed, and sharing email addresses in the Locker room when both sides agree | Contract, at your request |
 | Answering support requests and complaints | Legitimate interests |
@@ -67,9 +67,9 @@ We do not sell your data, use it for advertising, or make decisions about you by
 
 ### 4. What other users can see
 
-- **Teams see** a goalie’s display name, photo, playing level, and average star rating with the number of ratings, when the goalie matches or responds to their request.
+- **Teams see** a goalie’s display name, photo and playing level, when the goalie matches or responds to their request.
 - **Goalies see** a team’s name, photo and request details, including the rink or venue, date and time.
-- **Only the Rent-A-Goalie team sees** a team’s answers about a session, except that “did not turn up” counts as a 1-star rating in the goalie’s public average.
+- **Only the Rent-A-Goalie team sees** a team’s answers after a game about whether the goalie turned up and stayed the whole session. They are never shown to other users. There are no star ratings or reviews.
 - **Email addresses are never shown** to other users, with two exceptions. Once a booking is confirmed, the team and the goalie can each see the other’s sign-in email address, so they can contact each other about the game. In the Locker room, email addresses are shared when both sides agree.
 - If you report someone, we do not tell them who made the report.
 - If you block someone, they cannot see or contact you through the app.

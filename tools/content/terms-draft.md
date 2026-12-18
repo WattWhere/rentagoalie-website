@@ -9,7 +9,7 @@ This is a working draft of the Terms of Use for the Rent-A-Goalie app and websit
 - Words in **\[SQUARE BRACKETS\]** are placeholders to fill in once the company is formed.
 - The Privacy Policy is a separate document and is only linked from here.
 - No individual is named anywhere: the company and the “Rent-A-Goalie team” speak for the service (DEC-068).
-- The terms reflect decisions up to 17 December 2026: email-only sign-up, 18+ only, single-role accounts, in-app account deletion, report and block, public star ratings for goalies, and no money changing hands between teams and goalies.
+- The terms reflect decisions up to 17 December 2026: email-only sign-up, 18+ only, single-role accounts, in-app account deletion, report and block, a private post-game turned-up check (no ratings), and no money changing hands between teams and goalies.
 
 ## Points for Kevin to decide
 
@@ -74,7 +74,7 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 
 5.3 We do not employ, engage, contract with or act as agent for any goalie or team. Using the Service does not create any employment, agency, partnership or joint venture between you and us, and no user acts on our behalf. Goalies take part as independent volunteers, by arrangement with the team.
 
-5.4 We do not carry out background checks, identity checks or skills assessments on users. Profiles, levels, ratings and venue details come from users, and we do not guarantee that they are accurate or up to date.
+5.4 We do not carry out background checks, identity checks or skills assessments on users. Profiles, levels and venue details come from users, and we do not guarantee that they are accurate or up to date.
 
 5.5 Rink and venue information is provided for convenience. Always check session details with the team and the venue.
 
@@ -94,7 +94,7 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 
 7.2 Goalies can withdraw from a confirmed booking in the app, giving a reason, **up to 8 hours before the session starts**. After that, you cannot withdraw in the app. If something unavoidable happens, email the team as soon as you can, using the email address shown on the booking.
 
-7.3 Repeated late cancellations, withdrawals or no-shows may affect your ratings or standing, and may lead to a warning, suspension or removal of your account.
+7.3 Repeated late cancellations, withdrawals or no-shows may affect your standing, and may lead to a warning, suspension or removal of your account.
 
 7.4 We are not responsible for any cost, lost ice time or inconvenience caused by a cancellation or no-show.
 
@@ -124,15 +124,15 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 
 9.4 Meet only at the rink or venue named in the booking. If anyone makes you feel unsafe, leave, tell the venue staff, and report it to us in the app. In an emergency, call 999.
 
-### 10. Ratings
+### 10. After the game
 
-10.1 After a completed booking, the team can say whether the goalie turned up and completed the session, and can give the goalie a public rating from 1 to 5 stars. One rating can be given per completed booking, within 14 days.
+10.1 After a completed booking, the team is asked whether the goalie turned up and completed the session. One answer can be given per completed booking, within 14 days. There are no star ratings or reviews.
 
-10.2 A goalie’s average star rating and the number of ratings are shown to teams. If a team says the goalie did not turn up, that counts as a 1-star rating in the goalie’s average. The team’s other answers about the session are seen only by the Rent-A-Goalie team.
+10.2 These answers are private. They are seen only by the Rent-A-Goalie team and are never shown to other users. We use them to keep the Service reliable and to deal with repeated no-shows under clause 7.3.
 
-10.3 Ratings must be honest and based on the session itself. You must not rate a goalie as a threat, as a favour, in exchange for anything, or for reasons unrelated to their play and conduct.
+10.3 Answers must be honest and based on the session itself. You must not give a false answer as a threat, as a favour, in exchange for anything, or for reasons unrelated to the session.
 
-10.4 A goalie who thinks a rating is false, abusive or in breach of these terms can report it. We may remove ratings that break these terms, but we will not remove a rating just because it is low.
+10.4 If you think we have acted on a false answer about you, email support@rentagoalie.co.uk and we will look at it again.
 
 ### 11. The Locker room
 
@@ -157,7 +157,7 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 
 12.3 You must also not:
 
-- create fake accounts, fake requests or fake ratings;
+- create fake accounts, fake requests or false answers about a session;
 - harass, stalk or keep contacting someone who has blocked you or declined you;
 - try to get round a block, suspension or removal;
 - copy, scrape or harvest data from the Service, including other users’ details; or
@@ -176,7 +176,7 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 - what other users say or do, on or off the Service;
 - anything that happens at, or on the way to or from, a session or venue;
 - any injury, loss or damage that arises from a session, except as set out in clause 13.4;
-- the accuracy of user profiles, ratings or venue information; or
+- the accuracy of user profiles or venue information; or
 - loss of data, ice time, money or opportunity caused by events outside our reasonable control.
 
 13.3 Where we are responsible for loss you suffer, we are only responsible for loss that was a foreseeable result of our breaking these terms or failing to use reasonable care and skill. Because the Service is free, our total liability to you is limited to **£100**, except as set out in clause 13.4.
@@ -185,7 +185,7 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 
 ### 14. Reporting, blocking and moderation
 
-14.1 You can **report** any profile, team, request, booking, rating or listing in the app, giving a reason. You can also **block** any user. Blocked users cannot see or contact each other through the Service.
+14.1 You can **report** any profile, team, request, booking or listing in the app, giving a reason. You can also **block** any user. Blocked users cannot see or contact each other through the Service.
 
 14.2 The Rent-A-Goalie team reviews reports. We may remove content, cancel requests or bookings, give a warning, or suspend or remove an account if we reasonably believe someone has broken these terms or the law, or put others at risk.
 
