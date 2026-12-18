@@ -83,7 +83,7 @@ FOOT = """</main>
 </html>
 """
 
-DRAFT_BANNER = """<div class="notice"><p><strong>Draft.</strong> This document is being finalised before the app launches on 1 January 2027 and may change.</p></div>
+DRAFT_BANNER = """<div class="notice"><p><strong>Draft.</strong> This document is being finalised before the app launches and may change.</p></div>
 """
 
 
@@ -122,7 +122,7 @@ def main():
     CSSV = hashlib.sha1((out / "assets/styles.css").read_bytes()).hexdigest()[:8]
     pages = {
         "index.html": ("Rent-A-Goalie | Find a stand-in hockey goalie, fast",
-                       "Rent-A-Goalie connects UK recreational ice and inline hockey teams with available goalies. Free for teams and goalies. Launching 1 January 2027.",
+                       "Rent-A-Goalie connects UK recreational ice and inline hockey teams with available goalies. Free for teams and goalies. Coming soon to iPhone and Android.",
                        "/", (src / "home.html").read_text()),
         "support/index.html": ("Support | Rent-A-Goalie",
                                "Get help with the Rent-A-Goalie app: contact, common questions, reporting and safety.",

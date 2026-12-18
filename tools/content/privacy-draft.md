@@ -35,7 +35,7 @@ This policy covers the Rent-A-Goalie app and the website at rentagoalie.co.uk. I
 | Profile | Display name, profile or team photo, sport (ice or inline), playing level, years in goal, whether you have your own kit, your “About you” text | You |
 | Location | Your postcode area (for example RG12, never your full postcode), travel distance, home rink, the rinks on requests, and the full postcode of any venue a team types in itself (shown to that team and to a goalie once booked) | You. We turn postcode areas into approximate map points to work out distances. We do not track your device’s live location. |
 | Activity | “I’m available” responses, requests, offers, bookings, cancellations and reasons, and your pause and quiet-hours settings | You and your use of the app |
-| Post-game check | A team’s answers after a game: whether the goalie turned up and whether they stayed the whole session. Late withdrawals: the booking, the time and the reason the goalie gave | Teams |
+| Post-game check | A team’s answers after a game: whether the goalie turned up and whether they stayed the whole session. These answers are never shown to other users, but a session marked “did not turn up” is left out of the sessions-played count teams see. Late withdrawals: the booking, the time and the reason the goalie gave | Teams |
 | Safety records | Reports you make or that are made about you, blocks, moderation decisions and warnings | You, other users and the Rent-A-Goalie team |
 | Locker room | Team posts, “Get in touch” requests, and whether both sides agreed to share contact details | You and other users |
 | Device and notifications | Push notification token, device type, app version, notification settings | Your device |
@@ -67,9 +67,9 @@ We do not sell your data, use it for advertising, or make decisions about you by
 
 ### 4. What other users can see
 
-- **Teams see** a goalie’s display name, photo, playing level, years in goal, whether they have their own kit, their “About you” text and how many sessions they have completed on Rent-A-Goalie, when the goalie responds to their request. Teams never see a goalie’s home area.
+- **Teams see** a goalie’s display name, photo, playing level, years in goal, whether they have their own kit, their “About you” text and how many sessions they have played on Rent-A-Goalie (a session the team marked as “did not turn up” is not counted), when the goalie responds to their request. Teams never see a goalie’s home area.
 - **Goalies see** a team’s name, photo and request details, including the rink or venue, date and time.
-- **Only the Rent-A-Goalie team sees** a team’s answers after a game about whether the goalie turned up and stayed the whole session. They are never shown to other users. There are no star ratings or reviews.
+- **Only the Rent-A-Goalie team sees** a team’s answers after a game about whether the goalie turned up and stayed the whole session. They are never shown to other users, although a session marked “did not turn up” is not counted in the number of sessions played that teams see. There are no star ratings or reviews.
 - **Email addresses are never shown** to other users, with two exceptions. Once a booking is confirmed, the team and the goalie can each see the other’s sign-in email address, so they can contact each other about the game. In the Locker room, email addresses are shared when both sides agree.
 - If you report someone, we do not tell them who made the report.
 - If you block someone, they cannot see or contact you through the app.
@@ -100,7 +100,7 @@ Some providers are based in, or can access data from, the United States or other
 | --- | --- |
 | Your account and profile | Until you delete your account, then removed within 30 days |
 | Date of birth | Not stored. It is only checked at sign-up. |
-| Request and booking details | 12 months after the session, everything users typed is cleared: request notes and cancel, decline and withdrawal reasons. The booking record itself (who, where, when and its status) is kept while the accounts exist, because past sessions and the sessions-completed count use it |
+| Request and booking details | 12 months after the session, everything users typed is cleared: request notes and cancel, decline and withdrawal reasons. The booking record itself (who, where, when and its status) is kept while the accounts exist, because past sessions and the sessions-played count use it |
 | In-app notifications | 90 days |
 | Push tokens | Removed when you sign out or the token stops working |
 | Reports and moderation records | Up to 2 years after the case closes, to keep users safe and prevent banned users from returning |
