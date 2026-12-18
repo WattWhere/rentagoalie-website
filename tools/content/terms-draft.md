@@ -58,7 +58,7 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 
 ### 4. Your account
 
-4.1 You sign up with an email address, which we verify. Please keep your email address up to date, because we use it for booking confirmations, cancellations and important notices.
+4.1 You sign up with an email address, which we verify. Please keep your email address up to date, because we use it to sign you in and for important notices about your account.
 
 4.2 You must give accurate information about yourself or your team, including your name, playing level, sport and location. Do not pretend to be someone else or create an account for another person without their permission.
 
@@ -84,15 +84,15 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 
 6.2 The team then picks a goalie, and that goalie is asked to confirm. **A booking exists only when the chosen goalie confirms.** Offers can expire if the goalie does not answer in time.
 
-6.3 When a booking is confirmed, both sides agree to turn up on time, ready to play, for the whole session, and to treat each other with respect.
+6.3 When a booking is confirmed, both sides agree to turn up on time, ready to play, for the whole session, and to treat each other with respect. Once a booking is confirmed, the team and the goalie can each see the other’s sign-in email address, so they can contact each other about that session. Use it only for that purpose.
 
 6.4 We try to send notifications quickly and reliably, but we cannot guarantee that every push notification or email will arrive. Do not rely on the Service alone for anything time-critical.
 
 ### 7. Cancellations and no-shows
 
-7.1 Teams can cancel a request or a confirmed booking in the app, and must give a reason.
+7.1 Teams can cancel a request or a confirmed booking in the app, and can give a reason.
 
-7.2 Goalies can withdraw from a confirmed booking in the app, giving a reason, **up to 8 hours before the session starts**. After that, you cannot withdraw in the app. If something unavoidable happens, email support@rentagoalie.co.uk as soon as you can.
+7.2 Goalies can withdraw from a confirmed booking in the app, giving a reason, **up to 8 hours before the session starts**. After that, you cannot withdraw in the app. If something unavoidable happens, email the team as soon as you can, using the email address shown on the booking.
 
 7.3 Repeated late cancellations, withdrawals or no-shows may affect your ratings or standing, and may lead to a warning, suspension or removal of your account.
 
@@ -128,7 +128,7 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 
 10.1 After a completed booking, the team can say whether the goalie turned up and completed the session, and can give the goalie a public rating from 1 to 5 stars. One rating can be given per completed booking, within 14 days.
 
-10.2 A goalie’s average star rating and the number of ratings are shown to teams. The answers about turning up and completing the session are seen only by the Rent-A-Goalie team.
+10.2 A goalie’s average star rating and the number of ratings are shown to teams. If a team says the goalie did not turn up, that counts as a 1-star rating in the goalie’s average. The team’s other answers about the session are seen only by the Rent-A-Goalie team.
 
 10.3 Ratings must be honest and based on the session itself. You must not rate a goalie as a threat, as a favour, in exchange for anything, or for reasons unrelated to their play and conduct.
 
@@ -211,7 +211,7 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 
 ### 16. Notifications and emails
 
-16.1 The Service sends push notifications and emails about requests, offers, bookings, cancellations and reminders. You can change most notification settings in the app, but we will always send emails that are essential to your bookings or your account.
+16.1 The Service sends push notifications and in-app alerts about requests, offers, bookings, cancellations and reminders. You can change notification settings in the app, including pausing alerts and setting quiet hours. We send emails only to sign you in and for important notices about your account.
 
 16.2 We will not send you marketing emails unless you have agreed to receive them.
 

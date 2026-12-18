@@ -37,7 +37,7 @@
 <section class="band" aria-label="Highlights">
 <div class="wrap stats">
 <div><p class="h">£0</p><p>Goalies never pay. No money changes hands.</p></div>
-<div><p class="h">Instant alerts</p><p>Goalies near the rink hear about your game straight away.</p></div>
+<div><p class="h">Push alerts</p><p>Goalies near the rink get an alert on their phone.</p></div>
 <div><p class="h">18+</p><p>Adult rec hockey, with report and block built in.</p></div>
 </div>
 </section>
@@ -63,7 +63,7 @@
 <li>Post a request for an ice or inline session in seconds</li>
 <li>No more chasing goalies in group chats</li>
 <li>Star ratings from real completed games</li>
-<li>A calendar of every confirmed goalie</li>
+<li>A calendar of your upcoming booked games</li>
 </ul>
 </div>
 <div id="goalies" class="card big">
@@ -127,6 +127,7 @@
 <h2>Coming 1 January 2027</h2>
 <p>Free on iPhone and Android. Want to know the day it's out? Email us and we'll send you one message when the app is in the stores, nothing else.</p>
 <a class="btn btn-primary" href="mailto:launch@rentagoalie.co.uk?subject=Tell%20me%20when%20Rent-A-Goalie%20launches&amp;body=I'm%20a%20(goalie%20%2F%20team%20organiser)%20near%20(town)">Tell me when it launches</a>
+<p class="small" style="margin:0">No mail app? Copy the address: <code id="launch-addr" style="color:var(--chrome)">launch@rentagoalie.co.uk</code> <button type="button" class="copy" data-copy="launch@rentagoalie.co.uk">Copy</button></p>
 <p class="small">Or follow <a href="https://www.instagram.com/app.rentagoalie/">@app.rentagoalie</a> on Instagram.</p>
 <div class="btn-row" style="justify-content:center;margin-top:8px">
 <span class="btn btn-soon" aria-disabled="true">App Store<small>Coming soon</small></span>
@@ -134,3 +135,7 @@
 </div>
 </div>
 </section>
+<script>
+document.querySelectorAll('button.copy').forEach(function(b){b.addEventListener('click',function(){
+navigator.clipboard.writeText(b.dataset.copy).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},2000)});});});
+</script>

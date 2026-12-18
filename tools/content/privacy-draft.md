@@ -34,7 +34,7 @@ This policy covers the Rent-A-Goalie app and the website at rentagoalie.co.uk. I
 | Date of birth | Used only to check you are 18 or over. **We do not store it.** We keep only a record that you passed the check. | You, at sign-up |
 | Profile | Display name, profile or team photo, sport (ice or inline), playing level, preferred session types | You |
 | Location | Your postcode area (for example RG12, never your full postcode), travel distance, home rink, and the rinks or venue postcodes on requests | You. We turn postcode areas into approximate map points to work out distances. We do not track your device’s live location. |
-| Availability and activity | Availability, “I’m available” status, requests, offers, bookings, cancellations and reasons | You and your use of the app |
+| Activity | “I’m available” responses, requests, offers, bookings, cancellations and reasons, and your pause and quiet-hours settings | You and your use of the app |
 | Ratings | Star ratings teams give goalies, and whether a goalie turned up and completed the session | Teams |
 | Safety records | Reports you make or that are made about you, blocks, moderation decisions and warnings | You, other users and the Rent-A-Goalie team |
 | Locker room | Team posts, “Get in touch” requests, and whether both sides agreed to share contact details | You and other users |
@@ -50,11 +50,11 @@ We do not collect ID documents, payment details or special category data such as
 | --- | --- |
 | Creating and running your account, signing you in, and sending sign-in emails | Contract |
 | Checking you are 18 or over | Contract and legitimate interests (keeping the service adult-only) |
-| Matching teams with goalies by sport, level, distance and availability | Contract |
-| Sending push notifications and emails about requests, offers, bookings, cancellations and reminders | Contract |
+| Matching teams with goalies by sport, level and distance | Contract |
+| Sending push notifications and in-app alerts about requests, offers, bookings, cancellations and reminders | Contract |
 | Showing goalies’ star ratings to teams | Legitimate interests (helping teams choose reliable goalies) |
 | Handling reports and blocks, moderating content and keeping users safe | Legitimate interests, and legal obligations under the Online Safety Act 2023 |
-| Sharing email addresses in the Locker room when both sides agree | Contract, at your request |
+| Showing each side’s email address to the other once a booking is confirmed, and sharing email addresses in the Locker room when both sides agree | Contract, at your request |
 | Answering support requests and complaints | Legitimate interests |
 | Fixing bugs and keeping the service secure | Legitimate interests |
 | Keeping records the law requires and dealing with legal claims | Legal obligation and legitimate interests |
@@ -69,8 +69,8 @@ We do not sell your data, use it for advertising, or make decisions about you by
 
 - **Teams see** a goalie’s display name, photo, playing level, and average star rating with the number of ratings, when the goalie matches or responds to their request.
 - **Goalies see** a team’s name, photo and request details, including the rink or venue, date and time.
-- **Only the Rent-A-Goalie team sees** the answers about whether a goalie turned up and completed a session.
-- **Email addresses are never shown** to other users, except in the Locker room when both sides agree to share them.
+- **Only the Rent-A-Goalie team sees** a team’s answers about a session, except that “did not turn up” counts as a 1-star rating in the goalie’s public average.
+- **Email addresses are never shown** to other users, with two exceptions. Once a booking is confirmed, the team and the goalie can each see the other’s sign-in email address, so they can contact each other about the game. In the Locker room, email addresses are shared when both sides agree.
 - If you report someone, we do not tell them who made the report.
 - If you block someone, they cannot see or contact you through the app.
 
@@ -81,7 +81,7 @@ We use trusted service providers to run Rent-A-Goalie. They act on our instructi
 | Provider | What they do | Where data is held |
 | --- | --- | --- |
 | Supabase | Database, sign-in and photo storage | European Union |
-| Resend | Sending sign-in and booking emails | European Union (Ireland) |
+| Resend | Sending sign-in and account emails | European Union (Ireland) |
 | Expo | Delivering push notifications | United States |
 | Google (Firebase Cloud Messaging) and Apple (Push Notification service) | Delivering notifications to Android and Apple devices | United States and other countries |
 | GitHub Pages (GitHub) | Hosting the website rentagoalie.co.uk | United States |

@@ -122,3 +122,4 @@ section.pad{padding:64px 0}
 .partner{padding:28px}
 .big.card{padding:28px}
 }
+.copy{font:inherit;font-size:13px;color:var(--ice);background:none;border:1px solid var(--ice);padding:4px 10px;min-height:32px;cursor:pointer;margin-left:6px}.copy:hover{background:rgba(30,167,255,.1)}
