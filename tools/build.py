@@ -8,6 +8,7 @@ legal drafts exported from Claude Docs as Markdown (terms-draft.md,
 privacy-draft.md). Only the part from "## Terms of Use" / "## Privacy Policy"
 onwards is published; the draft notes above it are left out.
 """
+import hashlib
 import re
 import sys
 from pathlib import Path
@@ -41,7 +42,7 @@ HEAD = """<!doctype html>
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/chakra-petch-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/styles.css">
+<link rel="stylesheet" href="/assets/styles.css?v={cssv}">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -87,7 +88,7 @@ DRAFT_BANNER = """<div class="notice"><p><strong>Draft.</strong> This document i
 
 
 def page(title, desc, path, body):
-    return HEAD.format(title=title, desc=desc, site=SITE, path=path) + body + FOOT
+    return HEAD.format(title=title, desc=desc, site=SITE, path=path, cssv=CSSV) + body + FOOT
 
 
 def legal(md_text, start_heading, title):
@@ -115,8 +116,10 @@ def legal(md_text, start_heading, title):
 
 
 def main():
+    global CSSV
     src = Path(sys.argv[1])
     out = Path(sys.argv[2])
+    CSSV = hashlib.sha1((out / "assets/styles.css").read_bytes()).hexdigest()[:8]
     pages = {
         "index.html": ("Rent-A-Goalie | Find a stand-in hockey goalie, fast",
                        "Rent-A-Goalie connects UK recreational ice and inline hockey teams with available goalies. Free for teams and goalies. Launching 1 January 2027.",
