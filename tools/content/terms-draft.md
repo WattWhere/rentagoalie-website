@@ -80,7 +80,7 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 
 ### 6. Requests and bookings
 
-6.1 A team can send a request for a goalie to every goalie who matches (the “Light the lamp”). Goalies who are interested can say “I’m Available”. Saying “I’m Available” is not a booking.
+6.1 A team can send a request for one or two goalies, up to 21 days ahead. It goes to every goalie who matches (the “Light the lamp”). Goalies who are interested can say “I’m Available”. Saying “I’m Available” is not a booking.
 
 6.2 The team then picks a goalie, and that goalie is asked to confirm. **A booking exists only when the chosen goalie confirms.** Offers can expire if the goalie does not answer in time.
 
@@ -90,11 +90,11 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 
 ### 7. Cancellations and no-shows
 
-7.1 Teams can cancel a request or a confirmed booking in the app, and can give a reason.
+7.1 Teams can cancel a request in the app at any time before the session starts. If a goalie is already booked, the team can cancel that booking and then either ask other goalies instead (up to 45 minutes before the start) or cancel the whole session. When two goalies are booked, the team can cancel just one of them. Giving a reason is optional.
 
-7.2 Goalies can withdraw from a confirmed booking in the app, giving a reason, **up to 8 hours before the session starts**. After that, you cannot withdraw in the app. If something unavoidable happens, email the team as soon as you can, using the email address shown on the booking.
+7.2 Goalies can withdraw from a confirmed booking in the app at any time before the session starts. **Within 8 hours of the start, you must give a reason**. The team is told straight away, and other goalies are asked where there is still time. A withdrawal within 8 hours of the start is recorded as a late withdrawal. Only the Rent-A-Goalie team can see that record.
 
-7.3 Repeated late cancellations, withdrawals or no-shows may affect your standing, and may lead to a warning, suspension or removal of your account.
+7.3 Repeated late cancellations, late withdrawals or no-shows may affect your standing, and may lead to a warning, suspension or removal of your account.
 
 7.4 We are not responsible for any cost, lost ice time or inconvenience caused by a cancellation or no-show.
 
@@ -108,9 +108,9 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 - offer or promise a goalie payment, a fee or any other reward for playing; or
 - arrange any of the above through the app and then move it elsewhere.
 
-8.3 Any rink or ice costs are for the team to sort out with the venue. A team may tell a goalie something like “Ice fee covered by team” so the goalie knows they won’t be asked to pay. That is information only.
+8.3 Any rink or ice costs are for the team to sort out with the venue. A team can tick “Ice covered by team” on a request so the goalie knows they won’t be asked to pay. That is information only.
 
-8.4 The app may show a reminder if you type wording that looks like a payment request, and may flag it for the Rent-A-Goalie team to review. Breaking this clause may lead to content being removed, a request being cancelled, a warning or suspension.
+8.4 The app does not accept request notes, reasons or “About you” text that mentions money, including payment words and the £, $ and € signs. To say the team is covering the ice, tick “Ice covered by team”. Breaking this clause may lead to content being removed, a request being cancelled, a warning or suspension.
 
 8.5 We may introduce optional paid features in the future. Essential features, including requesting, finding and booking a goalie, will stay free. We will tell you the price and get your agreement before you pay for anything.
 
@@ -128,7 +128,7 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 
 10.1 After a completed booking, the team is asked whether the goalie turned up and completed the session. One answer can be given per completed booking, within 14 days. There are no star ratings or reviews.
 
-10.2 These answers are private. They are seen only by the Rent-A-Goalie team and are never shown to other users. We use them to keep the Service reliable and to deal with repeated no-shows under clause 7.3.
+10.2 These answers are private. They are seen only by the Rent-A-Goalie team and are never shown to other users. We use them to keep the Service reliable and to deal with repeated no-shows under clause 7.3. Late withdrawals (clause 7.2) are recorded in the same private way.
 
 10.3 Answers must be honest and based on the session itself. You must not give a false answer as a threat, as a favour, in exchange for anything, or for reasons unrelated to the session.
 
@@ -144,7 +144,7 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 
 ### 12. Community rules and your content
 
-12.1 Everything you add to the Service, such as your name, photo, bio, team details, requests, venue details and reports, is “**your content**”. You are responsible for it.
+12.1 Everything you add to the Service, such as your name, photo, “About you” text, team details, requests, venue details and reports, is “**your content**”. You are responsible for it.
 
 12.2 You must not use the Service to post or send anything that:
 
@@ -193,7 +193,7 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 
 14.4 We may report illegal content or behaviour to the police or other authorities, and share information with them where the law allows or requires.
 
-14.5 Moderation decisions are made by the Rent-A-Goalie team. We are not obliged to check all content before it appears, but we act on reports.
+14.5 Moderation decisions are made by the Rent-A-Goalie team. We are not obliged to check all content before it appears, but we act on reports. An automatic word check refuses a short list of offensive words in names, notes, reasons and posts. It cannot catch everything, so please report anything offensive.
 
 ### 15. Closing your account
 

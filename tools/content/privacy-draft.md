@@ -32,10 +32,10 @@ This policy covers the Rent-A-Goalie app and the website at rentagoalie.co.uk. I
 | --- | --- | --- |
 | Account details | Email address, password (stored encrypted), whether you are a goalie or a team, sign-in times | You |
 | Date of birth | Used only to check you are 18 or over. **We do not store it.** We keep only a record that you passed the check. | You, at sign-up |
-| Profile | Display name, profile or team photo, sport (ice or inline), playing level, years in goal, whether you have your own kit | You |
-| Location | Your postcode area (for example RG12, never your full postcode), travel distance, home rink, and the rinks or venue postcodes on requests | You. We turn postcode areas into approximate map points to work out distances. We do not track your device’s live location. |
+| Profile | Display name, profile or team photo, sport (ice or inline), playing level, years in goal, whether you have your own kit, your “About you” text | You |
+| Location | Your postcode area (for example RG12, never your full postcode), travel distance, home rink, the rinks on requests, and the full postcode of any venue a team types in itself (shown to that team and to a goalie once booked) | You. We turn postcode areas into approximate map points to work out distances. We do not track your device’s live location. |
 | Activity | “I’m available” responses, requests, offers, bookings, cancellations and reasons, and your pause and quiet-hours settings | You and your use of the app |
-| Post-game check | A team’s answers after a game: whether the goalie turned up and whether they stayed the whole session | Teams |
+| Post-game check | A team’s answers after a game: whether the goalie turned up and whether they stayed the whole session. Late withdrawals: the booking, the time and the reason the goalie gave | Teams |
 | Safety records | Reports you make or that are made about you, blocks, moderation decisions and warnings | You, other users and the Rent-A-Goalie team |
 | Locker room | Team posts, “Get in touch” requests, and whether both sides agreed to share contact details | You and other users |
 | Device and notifications | Push notification token, device type, app version, notification settings | Your device |
@@ -52,7 +52,7 @@ We do not collect ID documents, payment details or special category data such as
 | Checking you are 18 or over | Contract and legitimate interests (keeping the service adult-only) |
 | Matching teams with goalies by sport, level and distance | Contract |
 | Sending push notifications and in-app alerts about requests, offers, bookings, cancellations and reminders | Contract |
-| Checking that booked goalies turned up, to keep the service reliable and deal with repeated no-shows | Legitimate interests (keeping the service reliable) |
+| Checking that booked goalies turned up, and recording late withdrawals, to keep the service reliable and deal with repeated no-shows | Legitimate interests (keeping the service reliable) |
 | Handling reports and blocks, moderating content and keeping users safe | Legitimate interests, and legal obligations under the Online Safety Act 2023 |
 | Showing each side’s email address to the other once a booking is confirmed, and sharing email addresses in the Locker room when both sides agree | Contract, at your request |
 | Answering support requests and complaints | Legitimate interests |
@@ -61,13 +61,13 @@ We do not collect ID documents, payment details or special category data such as
 
 Where we rely on legitimate interests, we have balanced our interests against your rights. You can object at any time (see section 9).
 
-We do not sell your data, use it for advertising, or make decisions about you by purely automated means that have legal or similarly significant effects. Matching is automated, but it only decides which goalies are told about a request.
+We do not sell your data, use it for advertising, or make decisions about you by purely automated means that have legal or similarly significant effects. Matching is automated, but it only decides which goalies are told about a request. Before text is saved, an automatic check refuses offensive words and money wording. This is not profiling.
 
 **Launch sign-up list.** If you email launch@rentagoalie.co.uk to hear when the app is out, we keep your email address and anything you write. We use it only to send you one message when the app launches. Our legal basis is your consent. We delete it after the launch message is sent, or sooner if you ask us to at support@rentagoalie.co.uk.
 
 ### 4. What other users can see
 
-- **Teams see** a goalie’s display name, photo, playing level, years in goal and whether they have their own kit, when the goalie matches or responds to their request.
+- **Teams see** a goalie’s display name, photo, playing level, years in goal, whether they have their own kit, their “About you” text and how many sessions they have completed on Rent-A-Goalie, when the goalie responds to their request. Teams never see a goalie’s home area.
 - **Goalies see** a team’s name, photo and request details, including the rink or venue, date and time.
 - **Only the Rent-A-Goalie team sees** a team’s answers after a game about whether the goalie turned up and stayed the whole session. They are never shown to other users. There are no star ratings or reviews.
 - **Email addresses are never shown** to other users, with two exceptions. Once a booking is confirmed, the team and the goalie can each see the other’s sign-in email address, so they can contact each other about the game. In the Locker room, email addresses are shared when both sides agree.
@@ -81,10 +81,10 @@ We use trusted service providers to run Rent-A-Goalie. They act on our instructi
 | Provider | What they do | Where data is held |
 | --- | --- | --- |
 | Supabase | Database, sign-in and photo storage | European Union |
-| Resend | Sending sign-in and account emails | European Union (Ireland) |
+| Resend | Sending sign-in and account emails, and telling our support mailbox when a report is filed (the email holds no details from the report) | European Union (Ireland) |
 | Expo | Delivering push notifications | United States |
 | Google (Firebase Cloud Messaging) and Apple (Push Notification service) | Delivering notifications to Android and Apple devices | United States and other countries |
-| GitHub Pages (GitHub) | Hosting the website rentagoalie.co.uk | United States |
+| GitHub Pages (GitHub) | Hosting the website rentagoalie.co.uk, and storing our encrypted nightly backups for 14 days | United States |
 | 123 Reg | Our domain name and DNS | United Kingdom |
 | ImprovMX | Forwarding emails sent to support@rentagoalie.co.uk | Outside the UK (see section 6) |
 
@@ -100,12 +100,12 @@ Some providers are based in, or can access data from, the United States or other
 | --- | --- |
 | Your account and profile | Until you delete your account, then removed within 30 days |
 | Date of birth | Not stored. It is only checked at sign-up. |
-| Request and booking details | 12 months after the session, then reduced to anonymous totals |
+| Request and booking details | 12 months after the session, everything users typed is cleared: request notes and cancel, decline and withdrawal reasons. The booking record itself (who, where, when and its status) is kept while the accounts exist, because past sessions and the sessions-completed count use it |
 | In-app notifications | 90 days |
 | Push tokens | Removed when you sign out or the token stops working |
 | Reports and moderation records | Up to 2 years after the case closes, to keep users safe and prevent banned users from returning |
 | Support emails | Up to 2 years |
-| Backups | Overwritten on our provider’s normal backup cycle |
+| Backups | An encrypted backup is taken every night and kept for 14 days, as well as our provider’s normal backup cycle |
 
 ### 8. Deleting your account
 
@@ -118,7 +118,7 @@ When you delete your account, we remove your email, profile, photo, location and
 Under UK data protection law, you have the right to:
 
 - **access** a copy of your personal data;
-- **correct** data that is wrong;
+- **correct** data that is wrong. You can change your email address and password yourself in the app, under My profile, Account, “Email and password”. Changing your email needs a code sent to both the old and the new address. If you can’t reach your old address, email support;
 - **delete** your data;
 - **restrict** how we use it;
 - **object** to our use of it, where we rely on legitimate interests;
