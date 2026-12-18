@@ -18,7 +18,8 @@ img,video{max-width:100%;display:block}
 .btn-primary{background:var(--ice);color:#04111F}.btn-primary:hover{background:var(--ice-hi);color:#04111F}
 .btn-light{background:var(--chrome);color:var(--night)}.btn-light:hover{background:#fff;color:var(--night)}
 .btn-outline{border-color:var(--ice);color:var(--ice)}.btn-outline:hover{background:rgba(30,167,255,.1)}
-.btn[aria-disabled="true"]{cursor:default}
+.btn-soon{border-color:#3A4C66;color:var(--silver);background:rgba(255,255,255,.03);cursor:default;flex-direction:row}
+.btn small{font-family:'IBM Plex Sans',sans-serif;text-transform:none;letter-spacing:0;font-weight:500;font-size:12px;color:var(--ice);border:1px solid rgba(30,167,255,.5);padding:2px 8px;margin-left:4px}
 .skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:16px;background:var(--chrome);color:var(--night);padding:8px 12px;z-index:10}
 :focus-visible{outline:2px solid var(--ice-hi);outline-offset:3px}
 
@@ -35,7 +36,7 @@ img,video{max-width:100%;display:block}
 .site-footer{border-top:1px solid var(--rule);padding:40px 0;font-size:14px;color:var(--muted)}
 .site-footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:flex-start}
 .site-footer p{margin:4px 0 0}.site-footer strong{color:var(--chrome)}
-.site-footer nav{display:flex;gap:20px;flex-wrap:wrap}.site-footer nav a{color:var(--silver)}
+.site-footer nav{display:flex;gap:4px 20px;flex-wrap:wrap}.site-footer nav a{color:var(--silver);display:inline-flex;align-items:center;min-height:44px;padding:0 2px}
 
 /* home */
 .glow{background:radial-gradient(60% 70% at 75% 30%,rgba(30,167,255,.18),rgba(10,18,32,0) 70%),var(--night)}
@@ -107,10 +108,14 @@ section.pad{padding:96px 0}
 
 @media (max-width:720px){
 .wrap{padding:0 20px}
-.nav a.hide-sm{display:none}
-.site-header .wrap{flex-wrap:nowrap}
+.site-header .wrap{flex-wrap:wrap;gap:0;padding-top:10px}
+.nav{order:2;width:100%;flex-wrap:nowrap;overflow-x:auto;gap:0 20px;padding:4px 0 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.nav::-webkit-scrollbar{display:none}
+.nav a{white-space:nowrap}
+.nav a.hide-sm{display:inline-flex;align-items:center;min-height:44px}
+.site-footer nav{gap:0 18px}
 .brand img{width:48px;height:32px}.brand span{font-size:18px}
-.nav .btn{padding:0 14px}
+.nav .btn{padding:0 14px;order:-1;min-height:40px;flex:none}
 .grid2{grid-template-columns:1fr}
 section.pad{padding:64px 0}
 .hero{padding:48px 0 64px}

@@ -49,7 +49,7 @@ HEAD = """<!doctype html>
 <a class="hide-sm" href="/#goalies">Goalies</a>
 <a class="hide-sm" href="/#locker">Locker room</a>
 <a class="hide-sm" href="/#partners">Partners</a>
-<a class="btn btn-primary" href="/#get">Get the app</a>
+<a class="btn btn-primary" href="/#get">Launch news</a>
 </nav>
 </div>
 </header>
