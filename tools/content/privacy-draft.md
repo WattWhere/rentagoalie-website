@@ -63,7 +63,7 @@ Where we rely on legitimate interests, we have balanced our interests against yo
 
 We do not sell your data, use it for advertising, or make decisions about you by purely automated means that have legal or similarly significant effects. Matching is automated, but it only decides which goalies are told about a request. Before text is saved, an automatic check refuses offensive words and money wording (chat messages are checked for offensive words only). This is not profiling.
 
-**Launch sign-up list.** If you email launch@rentagoalie.co.uk to hear when the app is out, we keep your email address and anything you write. We use it only to send you one message when the app launches. Our legal basis is your consent. We delete it after the launch message is sent, or sooner if you ask us to at support@rentagoalie.co.uk.
+**Launch sign-up list.** If you join the launch list on our website, we keep your email address, whether you are a goalie or a team organiser, and when you joined. If you email launch@rentagoalie.co.uk instead, we keep your email address and anything you write. We use it only to send you one message when the app launches. Our legal basis is your consent, which you give by ticking the box on the form or by emailing us. The website list is stored in Google Forms and Google Sheets in our Google account. We delete it after the launch message is sent, or sooner if you ask us to at support@rentagoalie.co.uk.
 
 ### 4. What other users can see
 
@@ -83,7 +83,7 @@ We use trusted service providers to run Rent-A-Goalie. They act on our instructi
 | Supabase | Database, sign-in and photo storage | European Union |
 | Resend | Sending sign-in and account emails, and telling our support mailbox when a report is filed (the email holds no details from the report) | European Union (Ireland) |
 | Expo | Delivering push notifications | United States |
-| Google (Firebase Cloud Messaging) and Apple (Push Notification service) | Delivering notifications to Android and Apple devices. A chat notification includes the sender’s name and the start of the message (up to 120 characters), which also passes through Expo | United States and other countries |
+| Google (Firebase Cloud Messaging) and Apple (Push Notification service) | Delivering notifications to Android and Apple devices, and (Google only) storing the website launch list in Google Forms and Google Sheets. A chat notification includes the sender’s name and the start of the message (up to 120 characters), which also passes through Expo | United States and other countries |
 | GitHub Pages (GitHub) | Hosting the website rentagoalie.co.uk, and storing our encrypted nightly backups for 14 days | United States |
 | 123 Reg | Our domain name and DNS | United Kingdom |
 | ImprovMX | Forwarding emails sent to support@rentagoalie.co.uk | Outside the UK (see section 6) |
