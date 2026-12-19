@@ -193,7 +193,7 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 
 14.4 We may report illegal content or behaviour to the police or other authorities, and share information with them where the law allows or requires.
 
-14.5 Moderation decisions are made by the Rent-A-Goalie team. We are not obliged to check all content before it appears, but we act on reports. An automatic word check refuses a short list of offensive words in names, notes, reasons and posts. It cannot catch everything, so please report anything offensive.
+14.5 Moderation decisions are made by the Rent-A-Goalie team. We are not obliged to check all content before it appears, but we act on reports. An automatic word check refuses a short list of offensive words in names, notes, reasons, posts and chat messages. It cannot catch everything, so please report anything offensive.
 
 ### 15. Closing your account
 

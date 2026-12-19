@@ -61,7 +61,7 @@ We do not collect ID documents, payment details or special category data such as
 
 Where we rely on legitimate interests, we have balanced our interests against your rights. You can object at any time (see section 9).
 
-We do not sell your data, use it for advertising, or make decisions about you by purely automated means that have legal or similarly significant effects. Matching is automated, but it only decides which goalies are told about a request. Before text is saved, an automatic check refuses offensive words and money wording. This is not profiling.
+We do not sell your data, use it for advertising, or make decisions about you by purely automated means that have legal or similarly significant effects. Matching is automated, but it only decides which goalies are told about a request. Before text is saved, an automatic check refuses offensive words and money wording (chat messages are checked for offensive words only). This is not profiling.
 
 **Launch sign-up list.** If you email launch@rentagoalie.co.uk to hear when the app is out, we keep your email address and anything you write. We use it only to send you one message when the app launches. Our legal basis is your consent. We delete it after the launch message is sent, or sooner if you ask us to at support@rentagoalie.co.uk.
 
