@@ -123,3 +123,17 @@ section.pad{padding:64px 0}
 .big.card{padding:28px}
 }
 .copy{font:inherit;font-size:13px;color:var(--ice);background:none;border:1px solid var(--ice);padding:4px 10px;min-height:32px;cursor:pointer;margin-left:6px}.copy:hover{background:rgba(30,167,255,.1)}
+.narrow{max-width:620px}
+.signup{display:flex;flex-direction:column;gap:14px;margin-top:28px;background:var(--card);border:1px solid #22324A;padding:24px}
+.signup label{font-weight:600}
+.signup input[type=email]{font:inherit;font-size:16px;min-height:48px;padding:0 14px;background:var(--night);color:#fff;border:1px solid #3A4C66}
+.signup input[type=email]:focus{outline:2px solid var(--ice);outline-offset:1px}
+.signup fieldset{border:0;padding:0;margin:0;display:flex;gap:10px 22px;flex-wrap:wrap}
+.signup legend{font-weight:600;margin-bottom:8px;width:100%}
+.signup .choice{font-weight:400;display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer}
+.signup .tick{align-items:flex-start;min-height:0;padding:6px 0}
+.signup input[type=radio],.signup input[type=checkbox]{width:22px;height:22px;accent-color:var(--ice);flex:none;margin:0}
+.signup .tick input{margin-top:2px}
+.signup .btn{align-self:flex-start;cursor:pointer}
+.signup .btn:disabled{opacity:.6;cursor:default}
+.form-error{color:#FF8A8A;margin:0}

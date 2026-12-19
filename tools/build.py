@@ -55,7 +55,7 @@ HEAD = """<!doctype html>
 <a class="hide-sm" href="/#goalies">Goalies</a>
 <a class="hide-sm" href="/#locker">Locker room</a>
 <a class="hide-sm" href="/#partners">Partners</a>
-<a class="btn btn-primary" href="/#get">Launch news</a>
+<a class="btn btn-primary" href="/launch/">Launch news</a>
 </nav>
 </div>
 </header>
@@ -115,6 +115,22 @@ def legal(md_text, start_heading, title):
     return body
 
 
+# Launch list: Google Form that stores answers in a Sheet in the project Google account.
+# Fill these in from the form's "Get pre-filled link" (entry ids) and its formResponse URL.
+LAUNCH_FORM = {
+    "{{FORM_ACTION}}": "https://docs.google.com/forms/d/e/FORM_ID_TO_ADD/formResponse",
+    "{{FORM_EMAIL}}": "entry.EMAIL_ID",
+    "{{FORM_ROLE}}": "entry.ROLE_ID",
+    "{{FORM_CONSENT}}": "entry.CONSENT_ID",
+}
+
+
+def launch_page(text):
+    for k, v in LAUNCH_FORM.items():
+        text = text.replace(k, v)
+    return text
+
+
 def main():
     global CSSV
     src = Path(sys.argv[1])
@@ -127,6 +143,9 @@ def main():
         "support/index.html": ("Support | Rent-A-Goalie",
                                "Get help with the Rent-A-Goalie app: contact, common questions, reporting and safety.",
                                "/support/", (src / "support.html").read_text()),
+        "launch/index.html": ("Join the launch list | Rent-A-Goalie",
+                              "Leave your email and we'll tell you once when the Rent-A-Goalie app launches.",
+                              "/launch/", launch_page((src / "launch.html").read_text())),
         "delete-account/index.html": ("Delete your account | Rent-A-Goalie",
                                       "How to delete your Rent-A-Goalie account and what happens to your data.",
                                       "/delete-account/", (src / "delete-account.html").read_text()),
@@ -148,7 +167,7 @@ def main():
     (out / "CNAME").write_text("rentagoalie.co.uk\n")
     (out / ".nojekyll").write_text("")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
-    urls = ["/", "/support/", "/delete-account/", "/terms/", "/privacy/"]
+    urls = ["/", "/launch/", "/support/", "/delete-account/", "/terms/", "/privacy/"]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     sm += "".join(f"<url><loc>{SITE}{u}</loc></url>\n" for u in urls) + "</urlset>\n"
     (out / "sitemap.xml").write_text(sm)

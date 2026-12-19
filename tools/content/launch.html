@@ -1,0 +1,45 @@
+<section class="doc"><div class="wrap narrow">
+<p class="eyebrow">Coming soon</p>
+<h1>Tell me when it launches</h1>
+<p>Rent-A-Goalie is coming to iPhone and Android. Leave your email and we'll send you one message when the app is out. That's all we'll use it for.</p>
+
+<form id="launch-form" class="signup" method="post" action="{{FORM_ACTION}}" novalidate>
+<label for="lf-email">Your email</label>
+<input id="lf-email" name="{{FORM_EMAIL}}" type="email" autocomplete="email" required placeholder="you@example.com">
+
+<fieldset>
+<legend>I'm a</legend>
+<label class="choice"><input type="radio" name="{{FORM_ROLE}}" value="Goalie" required> Goalie</label>
+<label class="choice"><input type="radio" name="{{FORM_ROLE}}" value="Team organiser"> Team organiser</label>
+</fieldset>
+
+<label class="choice tick"><input id="lf-consent" type="checkbox" name="{{FORM_CONSENT}}" value="Yes" required> Yes, email me once when Rent-A-Goalie launches. I can ask to be removed at any time.</label>
+
+<p id="lf-error" class="form-error" role="alert" hidden></p>
+<button class="btn btn-primary" type="submit">Join the launch list</button>
+<p class="small">See our <a href="/privacy/">Privacy Policy</a> for how we look after your details. We delete the list once the launch email has gone.</p>
+</form>
+
+<div id="lf-thanks" class="notice" hidden tabindex="-1"><p><strong>You're on the list.</strong> We'll email you once when Rent-A-Goalie launches.</p></div>
+</div></section>
+<script>
+(function(){
+var f=document.getElementById('launch-form'),err=document.getElementById('lf-error'),ok=document.getElementById('lf-thanks');
+f.addEventListener('submit',function(e){
+e.preventDefault();
+var email=f.querySelector('input[type=email]'),role=f.querySelector('input[type=radio]:checked'),tick=document.getElementById('lf-consent'),msg='';
+if(!email.value||!email.checkValidity())msg='Please enter a valid email address.';
+else if(!role)msg='Please choose goalie or team organiser.';
+else if(!tick.checked)msg='Please tick the box so we can email you at launch.';
+if(msg){err.textContent=msg;err.hidden=false;return;}
+err.hidden=true;
+var b=f.querySelector('button');b.disabled=true;b.textContent='Sending…';
+fetch(f.action,{method:'POST',mode:'no-cors',body:new FormData(f)}).then(function(){
+f.hidden=true;ok.hidden=false;ok.focus();
+}).catch(function(){
+b.disabled=false;b.textContent='Join the launch list';
+err.textContent='That didn\'t send. Check your connection and try again, or email launch@rentagoalie.co.uk.';err.hidden=false;
+});
+});
+})();
+</script>
