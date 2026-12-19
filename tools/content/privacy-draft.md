@@ -32,7 +32,7 @@ This policy covers the Rent-A-Goalie app and the website at rentagoalie.co.uk. I
 | --- | --- | --- |
 | Account details | Email address, password (stored encrypted), whether you are a goalie or a team, sign-in times | You |
 | Date of birth | Used only to check you are 18 or over. **We do not store it.** We keep only a record that you passed the check. | You, at sign-up |
-| Profile | Display name, profile or team photo, sport (ice or inline), playing level, years in goal, whether you have your own kit, your “About you” text | You |
+| Profile | Display name, profile or team photo, sport (ice or inline), playing level, your “About you” text | You |
 | Location | Your postcode area (for example RG12, never your full postcode), travel distance, home rink, the rinks on requests, and the full postcode of any venue a team types in itself (shown to that team and to a goalie once booked) | You. We turn postcode areas into approximate map points to work out distances. We do not track your device’s live location. |
 | Activity | “I’m available” responses, requests, offers, bookings, cancellations and reasons, and your pause and quiet-hours settings | You and your use of the app |
 | Post-game check | A team’s answers after a game: whether the goalie turned up and whether they stayed the whole session. These answers are never shown to other users, but a session marked “did not turn up” is left out of the sessions-played count teams see. Late withdrawals: the booking, the time and the reason the goalie gave | Teams |
@@ -67,7 +67,7 @@ We do not sell your data, use it for advertising, or make decisions about you by
 
 ### 4. What other users can see
 
-- **Teams see** a goalie’s display name, photo, playing level, years in goal, whether they have their own kit, their “About you” text and how many sessions they have played on Rent-A-Goalie (a session the team marked as “did not turn up” is not counted), when the goalie responds to their request. Teams never see a goalie’s home area.
+- **Teams see** a goalie’s display name, photo, playing level, their “About you” text and how many sessions they have played on Rent-A-Goalie (a session the team marked as “did not turn up” is not counted), when the goalie responds to their request. Teams never see a goalie’s home area. If a goalie gives a reason when withdrawing from a booking, the team sees it.
 - **Goalies see** a team’s name, photo and request details, including the rink or venue, date and time.
 - **Only the Rent-A-Goalie team sees** a team’s answers after a game about whether the goalie turned up and stayed the whole session. They are never shown to other users, although a session marked “did not turn up” is not counted in the number of sessions played that teams see. There are no star ratings or reviews.
 - **Email addresses are never shown** to other users, with two exceptions. Once a booking is confirmed, the team and the goalie can each see the other’s sign-in email address, so they can contact each other about the game. In the Locker room, email addresses are shared when both sides agree.
@@ -118,7 +118,7 @@ When you delete your account, we remove your email, profile, photo, location and
 Under UK data protection law, you have the right to:
 
 - **access** a copy of your personal data;
-- **correct** data that is wrong. You can change your email address and password yourself in the app, under My profile, Account, “Email and password”. Changing your email needs a code sent to both the old and the new address. If you can’t reach your old address, email support;
+- **correct** data that is wrong. You can change your email address and password yourself in the app, under My profile, Edit profile (Edit my profile for a team), “Email and password”. Changing your email needs a code sent to both the old and the new address. If you can’t reach your old address, email support;
 - **delete** your data;
 - **restrict** how we use it;
 - **object** to our use of it, where we rely on legitimate interests;

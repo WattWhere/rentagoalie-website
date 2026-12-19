@@ -92,7 +92,7 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 
 7.1 Teams can cancel a request in the app at any time before the session starts. If a goalie is already booked, the team can cancel that booking and then either ask other goalies instead (up to 45 minutes before the start) or cancel the whole session. When two goalies are booked, the team can cancel just one of them. Giving a reason is optional.
 
-7.2 Goalies can withdraw from a confirmed booking in the app at any time before the session starts. **Within 8 hours of the start, you must give a reason**. The team is told straight away, and other goalies are asked where there is still time. A withdrawal within 8 hours of the start is recorded as a late withdrawal. Only the Rent-A-Goalie team can see that record.
+7.2 Goalies can withdraw from a confirmed booking in the app at any time before the session starts. **Within 8 hours of the start, you must give a reason**. The team is told straight away and sees any reason you give. Other goalies are asked where there is still time. A withdrawal within 8 hours of the start is recorded as a late withdrawal. Only the Rent-A-Goalie team can see that record.
 
 7.3 Repeated late cancellations, late withdrawals or no-shows may affect your standing, and may lead to a warning, suspension or removal of your account.
 
