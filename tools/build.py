@@ -122,6 +122,7 @@ LAUNCH_FORM = {
     "{{FORM_EMAIL}}": "entry.2057317053",
     "{{FORM_ROLE}}": "entry.1988163946",
     "{{FORM_CONSENT}}": "entry.1841849369",
+    "{{FORM_NEWS}}": "entry.191280479",
 }
 
 
