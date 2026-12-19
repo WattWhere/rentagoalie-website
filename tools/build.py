@@ -118,10 +118,10 @@ def legal(md_text, start_heading, title):
 # Launch list: Google Form that stores answers in a Sheet in the project Google account.
 # Fill these in from the form's "Get pre-filled link" (entry ids) and its formResponse URL.
 LAUNCH_FORM = {
-    "{{FORM_ACTION}}": "https://docs.google.com/forms/d/e/FORM_ID_TO_ADD/formResponse",
-    "{{FORM_EMAIL}}": "entry.EMAIL_ID",
-    "{{FORM_ROLE}}": "entry.ROLE_ID",
-    "{{FORM_CONSENT}}": "entry.CONSENT_ID",
+    "{{FORM_ACTION}}": "https://docs.google.com/forms/d/e/1FAIpQLSc4dy46e5m-FHZ1Vzw5SZMPZWJSQCy9vh9b-hz18klA6T8lrQ/formResponse",
+    "{{FORM_EMAIL}}": "entry.2057317053",
+    "{{FORM_ROLE}}": "entry.1988163946",
+    "{{FORM_CONSENT}}": "entry.1841849369",
 }
 
 
