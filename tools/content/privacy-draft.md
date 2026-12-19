@@ -34,7 +34,7 @@ This policy covers the Rent-A-Goalie app and the website at rentagoalie.co.uk. I
 | Date of birth | Used only to check you are 18 or over. **We do not store it.** We keep only a record that you passed the check. | You, at sign-up |
 | Profile | Display name, profile or team photo, sport (ice or inline), playing level, your “About you” text | You |
 | Location | Your postcode area (for example RG12, never your full postcode), travel distance, home rink, the rinks on requests, and the full postcode of any venue a team types in itself (shown to that team and to a goalie once booked) | You. We turn postcode areas into approximate map points to work out distances. We do not track your device’s live location. |
-| Activity | “I’m available” responses, requests, offers, bookings, cancellations and reasons, and your pause and quiet-hours settings | You and your use of the app |
+| Activity | “I’m available” responses, requests, offers, bookings, cancellations and reasons, your pause and quiet-hours settings, and chat messages you send about a booked game | You and your use of the app |
 | Post-game check | A team’s answers after a game: whether the goalie turned up and whether they stayed the whole session. These answers are never shown to other users, but a session marked “did not turn up” is left out of the sessions-played count teams see. Late withdrawals: the booking, the time and the reason the goalie gave | Teams |
 | Safety records | Reports you make or that are made about you, blocks, moderation decisions and warnings | You, other users and the Rent-A-Goalie team |
 | Locker room | Team posts, “Get in touch” requests, and whether both sides agreed to share contact details | You and other users |
@@ -54,7 +54,7 @@ We do not collect ID documents, payment details or special category data such as
 | Sending push notifications and in-app alerts about requests, offers, bookings, cancellations and reminders | Contract |
 | Checking that booked goalies turned up, and recording late withdrawals, to keep the service reliable and deal with repeated no-shows | Legitimate interests (keeping the service reliable) |
 | Handling reports and blocks, moderating content and keeping users safe | Legitimate interests, and legal obligations under the Online Safety Act 2023 |
-| Showing each side’s email address to the other once a booking is confirmed, and sharing email addresses in the Locker room when both sides agree | Contract, at your request |
+| Letting a team and its booked goalie message each other in the app, and sharing email addresses in the Locker room when both sides agree | Contract, at your request |
 | Answering support requests and complaints | Legitimate interests |
 | Fixing bugs and keeping the service secure | Legitimate interests |
 | Keeping records the law requires and dealing with legal claims | Legal obligation and legitimate interests |
@@ -70,9 +70,9 @@ We do not sell your data, use it for advertising, or make decisions about you by
 - **Teams see** a goalie’s display name, photo, playing level, their “About you” text and how many sessions they have played on Rent-A-Goalie (a session the team marked as “did not turn up” is not counted), when the goalie responds to their request. Teams never see a goalie’s home area. If a goalie gives a reason when withdrawing from a booking, the team sees it.
 - **Goalies see** a team’s name, photo and request details, including the rink or venue, date and time.
 - **Only the Rent-A-Goalie team sees** a team’s answers after a game about whether the goalie turned up and stayed the whole session. They are never shown to other users, although a session marked “did not turn up” is not counted in the number of sessions played that teams see. There are no star ratings or reviews.
-- **Email addresses are never shown** to other users, with two exceptions. Once a booking is confirmed, the team and the goalie can each see the other’s sign-in email address, so they can contact each other about the game. In the Locker room, email addresses are shared when both sides agree.
+- **Email addresses are never shown** to other users, except in the Locker room when both sides agree to share them. Chat messages about a booked game can be read only by the team and the goalie on that game. The Rent-A-Goalie team can read a message only while it is reported.
 - If you report someone, we do not tell them who made the report.
-- If you block someone, they cannot see or contact you through the app. A booking already made between you stays in place, so both names still show on that session until it ends or is cancelled.
+- If you block someone, they cannot see or contact you through the app, and any chat between you closes. A booking already made between you stays in place, so both names still show on that session until it ends or is cancelled.
 
 ### 5. Who we share data with
 
@@ -83,7 +83,7 @@ We use trusted service providers to run Rent-A-Goalie. They act on our instructi
 | Supabase | Database, sign-in and photo storage | European Union |
 | Resend | Sending sign-in and account emails, and telling our support mailbox when a report is filed (the email holds no details from the report) | European Union (Ireland) |
 | Expo | Delivering push notifications | United States |
-| Google (Firebase Cloud Messaging) and Apple (Push Notification service) | Delivering notifications to Android and Apple devices | United States and other countries |
+| Google (Firebase Cloud Messaging) and Apple (Push Notification service) | Delivering notifications to Android and Apple devices. A chat notification includes the sender’s name and the start of the message (up to 120 characters), which also passes through Expo | United States and other countries |
 | GitHub Pages (GitHub) | Hosting the website rentagoalie.co.uk, and storing our encrypted nightly backups for 14 days | United States |
 | 123 Reg | Our domain name and DNS | United Kingdom |
 | ImprovMX | Forwarding emails sent to support@rentagoalie.co.uk | Outside the UK (see section 6) |
@@ -100,7 +100,7 @@ Some providers are based in, or can access data from, the United States or other
 | --- | --- |
 | Your account and profile | Until you delete your account, then removed within 30 days |
 | Date of birth | Not stored. It is only checked at sign-up. |
-| Request and booking details | 12 months after the session, everything users typed is cleared: request notes and cancel, decline and withdrawal reasons. The booking record itself (who, where, when and its status) is kept while the accounts exist, because past sessions and the sessions-played count use it |
+| Request and booking details | 12 months after the session, everything users typed is cleared: request notes and cancel, decline and withdrawal reasons. The booking record itself (who, where, when and its status) is kept while the accounts exist, because past sessions and the sessions-played count use it. Chat messages can be read for 7 days after the chat closes and are deleted 30 days after it closes, or later while a report about them is open |
 | In-app notifications | 90 days |
 | Push tokens | Removed when you sign out or the token stops working |
 | Reports and moderation records | Up to 2 years after the case closes, to keep users safe and prevent banned users from returning |
@@ -111,7 +111,7 @@ Some providers are based in, or can access data from, the United States or other
 
 You can delete your account at any time in the app, under your account settings, or by emailing support@rentagoalie.co.uk. Goalies can’t delete their account within 8 hours of a confirmed booking.
 
-When you delete your account, we remove your email, profile, photo, location and push tokens. Past sessions stay in the other user’s history, but your name is replaced with “Former member”. We may keep a limited record of reports and moderation decisions, as set out in section 7.
+When you delete your account, we remove your email, profile, photo, location, push tokens and chat messages. Past sessions stay in the other user’s history, but your name is replaced with “Former member”. We may keep a limited record of reports and moderation decisions, as set out in section 7.
 
 ### 9. Your rights
 

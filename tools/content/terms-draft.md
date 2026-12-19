@@ -84,7 +84,7 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 
 6.2 The team then picks a goalie, and that goalie is asked to confirm. **A booking exists only when the chosen goalie confirms.** Offers can expire if the goalie does not answer in time.
 
-6.3 When a booking is confirmed, both sides agree to turn up on time, ready to play, for the whole session, and to treat each other with respect. Once a booking is confirmed, the team and the goalie can each see the other’s sign-in email address, so they can contact each other about that session. Use it only for that purpose.
+6.3 When a booking is confirmed, both sides agree to turn up on time, ready to play, for the whole session, and to treat each other with respect. Once a booking is confirmed, the team and the goalie can message each other in the app about that session. Email addresses are not shared.
 
 6.4 We try to send notifications quickly and reliably, but we cannot guarantee that every push notification or email will arrive. Do not rely on the Service alone for anything time-critical.
 
@@ -144,7 +144,7 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 
 ### 12. Community rules and your content
 
-12.1 Everything you add to the Service, such as your name, photo, “About you” text, team details, requests, venue details and reports, is “**your content**”. You are responsible for it.
+12.1 Everything you add to the Service, such as your name, photo, “About you” text, team details, requests, venue details, chat messages and reports, is “**your content**”. You are responsible for it.
 
 12.2 You must not use the Service to post or send anything that:
 
@@ -185,9 +185,9 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 
 ### 14. Reporting, blocking and moderation
 
-14.1 You can **report** any profile, team, request, booking or listing in the app, giving a reason. You can also **block** any user. Blocked users cannot see or contact each other through the Service, except on a booking already made between them: that booking stays in place, the team still sees the goalie’s name on it, and the team can cancel it.
+14.1 You can **report** any profile, team, request, booking, chat message or listing in the app, giving a reason. You can also **block** any user. Blocked users cannot see or contact each other through the Service, except on a booking already made between them: that booking stays in place, the team still sees the goalie’s name on it, and the team can cancel it. Blocking someone closes any chat between you.
 
-14.2 The Rent-A-Goalie team reviews reports. We may remove content, cancel requests or bookings, give a warning, or suspend or remove an account if we reasonably believe someone has broken these terms or the law, or put others at risk.
+14.2 The Rent-A-Goalie team reviews reports. We may remove content (including chat messages), cancel requests or bookings, give a warning, or suspend or remove an account if we reasonably believe someone has broken these terms or the law, or put others at risk.
 
 14.3 We will normally tell you why we have acted, unless doing so would be unlawful or put someone at risk. If you think we got it wrong, email support@rentagoalie.co.uk and we will look at it again.
 
@@ -211,7 +211,7 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 
 ### 16. Notifications and emails
 
-16.1 The Service sends push notifications and in-app alerts about requests, offers, bookings, cancellations and reminders. You can change notification settings in the app, including pausing alerts and setting quiet hours. We send emails only to sign you in and for important notices about your account.
+16.1 The Service sends push notifications and in-app alerts about requests, offers, bookings, cancellations, chat messages and reminders. You can change notification settings in the app, including pausing alerts and setting quiet hours. We send emails only to sign you in and for important notices about your account.
 
 16.2 We will not send you marketing emails unless you have agreed to receive them.
 
