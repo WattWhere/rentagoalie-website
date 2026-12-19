@@ -16,7 +16,7 @@ Only Kevin can supply items 1 and 2 below. Everything else has been resolved.
 
 ## Privacy Policy
 
-*Last updated: 18 December 2026*
+*Last updated: 19 December 2026*
 
 ### 1. Who we are
 

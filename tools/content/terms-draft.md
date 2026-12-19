@@ -32,7 +32,7 @@ Twelve points need a decision before these terms go live. The draft already take
 
 ## Terms of Use
 
-*Last updated: 18 December 2026*
+*Last updated: 19 December 2026*
 
 ### 1. About us
 
