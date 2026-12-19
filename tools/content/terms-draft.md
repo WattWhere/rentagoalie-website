@@ -185,7 +185,7 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 
 ### 14. Reporting, blocking and moderation
 
-14.1 You can **report** any profile, team, request, booking or listing in the app, giving a reason. You can also **block** any user. Blocked users cannot see or contact each other through the Service.
+14.1 You can **report** any profile, team, request, booking or listing in the app, giving a reason. You can also **block** any user. Blocked users cannot see or contact each other through the Service, except on a booking already made between them: that booking stays in place, the team still sees the goalie’s name on it, and the team can cancel it.
 
 14.2 The Rent-A-Goalie team reviews reports. We may remove content, cancel requests or bookings, give a warning, or suspend or remove an account if we reasonably believe someone has broken these terms or the law, or put others at risk.
 

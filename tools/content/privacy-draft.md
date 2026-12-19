@@ -72,7 +72,7 @@ We do not sell your data, use it for advertising, or make decisions about you by
 - **Only the Rent-A-Goalie team sees** a team’s answers after a game about whether the goalie turned up and stayed the whole session. They are never shown to other users, although a session marked “did not turn up” is not counted in the number of sessions played that teams see. There are no star ratings or reviews.
 - **Email addresses are never shown** to other users, with two exceptions. Once a booking is confirmed, the team and the goalie can each see the other’s sign-in email address, so they can contact each other about the game. In the Locker room, email addresses are shared when both sides agree.
 - If you report someone, we do not tell them who made the report.
-- If you block someone, they cannot see or contact you through the app.
+- If you block someone, they cannot see or contact you through the app. A booking already made between you stays in place, so both names still show on that session until it ends or is cancelled.
 
 ### 5. Who we share data with
 
