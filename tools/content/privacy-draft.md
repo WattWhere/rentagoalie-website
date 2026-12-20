@@ -81,7 +81,7 @@ We use trusted service providers to run Rent-A-Goalie. They act on our instructi
 | Provider | What they do | Where data is held |
 | --- | --- | --- |
 | Supabase | Database, sign-in and photo storage | European Union |
-| Resend | Sending sign-in and account emails, and telling our support mailbox when a report is filed (the email holds no details from the report) | European Union (Ireland) |
+| Resend | Sending sign-in and account emails, and emailing our support mailbox when a report is filed, and once a day while reports are still open. These emails say whether a goalie or a team made the report, what kind of thing was reported, the reason chosen and a report number. They contain no names, contact details, photos, notes or message text | European Union (Ireland) |
 | Expo | Delivering push notifications | United States |
 | Google (Firebase Cloud Messaging) and Apple (Push Notification service) | Delivering notifications to Android and Apple devices, and (Google only) storing the website launch list in Google Forms and Google Sheets. A chat notification includes the sender’s name and the start of the message (up to 120 characters), which also passes through Expo | United States and other countries |
 | GitHub Pages (GitHub) | Hosting the website rentagoalie.co.uk, and storing our encrypted nightly backups for 14 days | United States |
