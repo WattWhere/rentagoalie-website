@@ -195,13 +195,13 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 
 14.5 Moderation decisions are made by the Rent-A-Goalie team. We are not obliged to check all content before it appears, but we act on reports. An automatic word check refuses a short list of offensive words in names, notes, reasons, posts and chat messages. It cannot catch everything, so please report anything offensive.
 
-14.6 **How we protect you from illegal content.** Illegal content is not allowed anywhere on the Service. Anyone can report it from the app, or by emailing support@rentagoalie.co.uk. We check reports every day. To keep illegal content on the Service for as short a time as possible, we deal with it as follows:
+14.6 **How we protect you from illegal content.** Illegal content is not allowed anywhere on the Service. Anyone can report it from the app, choosing “Illegal content” as the reason, or by emailing support@rentagoalie.co.uk. We check reports every day. To keep illegal content on the Service for as short a time as possible, we deal with it as follows:
 
 - **Terrorism content.** We take it down as soon as we know about it, remove the account, and report it to the police.
 - **Child sexual exploitation and abuse content.** Rent-A-Goalie is for adults only. Any such content, and any attempt to contact a child for sexual purposes, is taken down as soon as we know about it. We remove the account and report it to the police and the National Crime Agency.
 - **Other priority illegal content.** This includes threats, harassment, stalking, hate crimes, fraud, selling drugs or weapons, encouraging suicide or serious self-harm, and sharing intimate images without consent. We take it down as soon as we know about it, and may suspend or remove the account and report it to the police.
 
-14.7 **Intimate images.** If an intimate image of you has been shared on the Service without your consent, report it in the app or email support@rentagoalie.co.uk. We will take it down within 48 hours of your report, and sooner where we can, and stop the account that shared it from sharing it again.
+14.7 **Intimate images.** If an intimate image of you has been shared on the Service without your consent, report it in the app, choosing “Intimate image shared without consent” as the reason, or email support@rentagoalie.co.uk. We will take it down within 48 hours of your report, and sooner where we can, and stop the account that shared it from sharing it again.
 
 14.8 **Our automatic word check.** The word check in clause 14.5 is the only automatic technology we use to find unwanted content. It compares each word in names, notes, reasons, posts and chat messages with a fixed list of offensive words, including common symbol swaps, before the text is saved. Outside chat it also refuses money wording (clause 8.4). It does not use artificial intelligence and it does not scan photos.
 
