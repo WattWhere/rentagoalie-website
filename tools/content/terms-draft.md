@@ -211,11 +211,11 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 
 15.1 You can **delete your account at any time** in the app, under your account settings, or by emailing support@rentagoalie.co.uk.
 
-15.2 A goalie cannot delete their account within 8 hours of a confirmed booking. Please withdraw from or complete the booking first.
+15.2 A goalie cannot delete their account within 8 hours of a confirmed booking. Please withdraw from or complete the booking first. This does not apply to a suspended account, which can be deleted at any time.
 
 15.3 When you delete your account, your profile, photo and contact details are removed. Records of past sessions are kept so the other side’s history still makes sense, but your name is replaced with “**Former member**”. Some information may be kept for longer where the law requires it or to deal with reports, as explained in our [Privacy Policy](https://rentagoalie.co.uk/privacy).
 
-15.4 We may suspend or close your account, with or without notice, if you break these terms, if we are required to by law, or if we reasonably need to in order to protect other users or the Service.
+15.4 We may suspend or close your account, with or without notice, if you break these terms, if we are required to by law, or if we reasonably need to in order to protect other users or the Service. Suspending an account cancels its future requests, offers and bookings, and the other side is told. While a suspension stands, the same email address cannot be used to sign up again, even if the account is deleted.
 
 15.5 We may close accounts that have not been used for **24 months**. We will email you at least 30 days beforehand so you can keep your account.
 

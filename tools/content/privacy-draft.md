@@ -54,6 +54,7 @@ We do not collect ID documents, payment details or special category data such as
 | Sending push notifications and in-app alerts about requests, offers, bookings, cancellations and reminders | Contract |
 | Checking that booked goalies turned up, and recording late withdrawals, to keep the service reliable and deal with repeated no-shows | Legitimate interests (keeping the service reliable) |
 | Handling reports and blocks, moderating content and keeping users safe | Legitimate interests, and legal obligations under the Online Safety Act 2023 |
+| Stopping suspended people from signing up again with the same email address | Legitimate interests (keeping users safe) |
 | Letting a team and its booked goalie message each other in the app, and sharing email addresses in the Locker room when both sides agree | Contract, at your request |
 | Answering support requests and complaints | Legitimate interests |
 | Fixing bugs and keeping the service secure | Legitimate interests |
@@ -104,12 +105,13 @@ Some providers are based in, or can access data from, the United States or other
 | In-app notifications | 90 days |
 | Push tokens | Removed when you sign out or the token stops working |
 | Reports and moderation records | Up to 2 years after the case closes, to keep users safe and prevent banned users from returning |
+| A suspended account’s email address | Only a scrambled form, never the address itself. Kept while the suspension stands, even if the account is deleted, so the person can’t sign up again with that address. |
 | Support emails | Up to 2 years |
 | Backups | An encrypted backup is taken every night and kept for 14 days, as well as our provider’s normal backup cycle |
 
 ### 8. Deleting your account
 
-You can delete your account at any time in the app, under your account settings, or by emailing support@rentagoalie.co.uk. Goalies can’t delete their account within 8 hours of a confirmed booking.
+You can delete your account at any time in the app, under your account settings, or by emailing support@rentagoalie.co.uk. Goalies can’t delete their account within 8 hours of a confirmed booking. If your account is suspended, you can still delete it, at any time. We then keep a scrambled form of your email address while the suspension stands (see section 7). If you think a suspension is wrong, email support@rentagoalie.co.uk.
 
 When you delete your account, we remove your email, profile, photo, location, push tokens and chat messages. Past sessions stay in the other user’s history, but your name is replaced with “Former member”. We may keep a limited record of reports and moderation decisions, as set out in section 7.
 
