@@ -144,7 +144,7 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 
 ### 12. Community rules and your content
 
-12.1 Everything you add to the Service, such as your name, “About you” text, team details, requests, venue details, chat messages and reports, is “**your content**”. You are responsible for it.
+12.1 Everything you add to the Service, such as your name, photo, “About you” text, team details, requests, venue details, chat messages and reports, is “**your content**”. You are responsible for it.
 
 12.2 You must not use the Service to post or send anything that:
 
@@ -163,9 +163,9 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 - copy, scrape or harvest data from the Service, including other users’ details; or
 - interfere with, overload, reverse-engineer or try to break into the Service.
 
-12.4 You keep ownership of your content. You give us a non-exclusive, royalty-free licence to store, display and use it to run and improve the Service, for as long as it is on the Service. Names are shown to other users as part of how the Service works.
+12.4 You keep ownership of your content. You give us a non-exclusive, royalty-free licence to store, display and use it to run and improve the Service, for as long as it is on the Service. Profile photos and names are shown to other users as part of how the Service works.
 
-12.5 The Service does not let you upload photos. Do not share links to photos of other people, including children, without their permission.
+12.5 Only upload photos you have the right to use. Do not upload photos of other people, including children, without their permission.
 
 ### 13. Our responsibility to you
 
@@ -213,7 +213,7 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 
 15.2 A goalie cannot delete their account within 8 hours of a confirmed booking. Please withdraw from or complete the booking first. This does not apply to a suspended account, which can be deleted at any time.
 
-15.3 When you delete your account, your profile and contact details are removed. Records of past sessions are kept so the other side’s history still makes sense, but your name is replaced with “**Former member**”. Some information may be kept for longer where the law requires it or to deal with reports, as explained in our [Privacy Policy](https://rentagoalie.co.uk/privacy).
+15.3 When you delete your account, your profile, photo and contact details are removed. Records of past sessions are kept so the other side’s history still makes sense, but your name is replaced with “**Former member**”. Some information may be kept for longer where the law requires it or to deal with reports, as explained in our [Privacy Policy](https://rentagoalie.co.uk/privacy).
 
 15.4 We may suspend or close your account, with or without notice, if you break these terms, if we are required to by law, or if we reasonably need to in order to protect other users or the Service. Suspending an account cancels its future requests, offers and bookings, and the other side is told. While a suspension stands, the same email address cannot be used to sign up again, even if the account is deleted.
 
