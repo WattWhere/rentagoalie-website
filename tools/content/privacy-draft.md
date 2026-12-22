@@ -36,7 +36,7 @@ This policy covers the Rent-A-Goalie app and the website at rentagoalie.co.uk. I
 | Location | Your postcode area (for example RG12, never your full postcode), travel distance, home rink, the rinks on requests, and the full postcode of any venue a team types in itself (shown to that team and to a goalie once booked) | You. We turn postcode areas into approximate map points to work out distances. We do not track your device’s live location. |
 | Activity | “I’m available” responses, requests, offers, bookings, cancellations and reasons, your pause and quiet-hours settings, and chat messages you send about a booked game | You and your use of the app |
 | Post-game check | A team’s answers after a game: whether the goalie turned up and whether they stayed the whole session. These answers are never shown to other users, but a session marked “did not turn up” is left out of the sessions-played count teams see. Late withdrawals: the booking, the time and the reason the goalie gave | Teams |
-| Safety records | Reports you make or that are made about you, blocks, moderation decisions and warnings | You, other users and the Rent-A-Goalie team |
+| Safety records | Reports you make or that are made about you, blocks, moderation decisions and warnings, and any text removed by the Rent-A-Goalie team (kept with the report and deleted with it) | You, other users and the Rent-A-Goalie team |
 | Locker room | Team posts, “Get in touch” requests, and whether both sides agreed to share contact details | You and other users |
 | Device and notifications | Push notification token, device type, app version, notification settings | Your device |
 | Support messages | Anything you send to support@rentagoalie.co.uk | You |
@@ -82,7 +82,7 @@ We use trusted service providers to run Rent-A-Goalie. They act on our instructi
 | Provider | What they do | Where data is held |
 | --- | --- | --- |
 | Supabase | Database, sign-in and photo storage | European Union |
-| Resend | Sending sign-in and account emails, and emailing our support mailbox when a report is filed, and once a day while reports are still open. These emails say whether a goalie or a team made the report, what kind of thing was reported, the reason chosen and a report number. They contain no names, contact details, photos, notes or message text | European Union (Ireland) |
+| Resend | Sending sign-in and account emails, and emailing our support mailbox when a report is filed, and once a day while reports are still open. These emails say whether a goalie or a team made the report, what kind of thing was reported, the reason chosen and a report number. The daily email also lists, by number only, any photo file that could not be deleted. They contain no names, contact details, photos, notes or message text | European Union (Ireland) |
 | Expo | Delivering push notifications | United States |
 | Google (Firebase Cloud Messaging) and Apple (Push Notification service) | Delivering notifications to Android and Apple devices, and (Google only) storing the website launch list in Google Forms and Google Sheets. A chat notification includes the sender’s name and the start of the message (up to 120 characters), which also passes through Expo | United States and other countries |
 | GitHub Pages (GitHub) | Hosting the website rentagoalie.co.uk, and storing our encrypted nightly backups for 14 days | United States |
@@ -105,6 +105,9 @@ Some providers are based in, or can access data from, the United States or other
 | In-app notifications | 90 days |
 | Push tokens | Removed when you sign out or the token stops working |
 | Reports and moderation records | Up to 2 years after the case closes, to keep users safe and prevent banned users from returning |
+| Child sexual abuse material we report to the National Crime Agency | The material and the related account data are kept for 1 year from the report, and the report number for 5 years, as the law requires |
+| A photo hidden by the Rent-A-Goalie team | Kept for up to 30 days where only the Rent-A-Goalie team can reach it, so it can be reported if needed, then deleted, unless it was reported to the police or the National Crime Agency |
+| Accounts that never finish sign-up | Deleted after 7 days |
 | A suspended account’s email address | Only a scrambled form, never the address itself. Kept while the suspension stands, even if the account is deleted, so the person can’t sign up again with that address. |
 | Support emails | Up to 2 years |
 | Backups | An encrypted backup is taken every night and kept for 14 days, as well as our provider’s normal backup cycle |

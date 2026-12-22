@@ -32,7 +32,7 @@ Twelve points need a decision before these terms go live. The draft already take
 
 ## Terms of Use
 
-*Last updated: 20 December 2026*
+*Last updated: 22 December 2026*
 
 ### 1. About us
 
@@ -185,7 +185,7 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 
 ### 14. Reporting, blocking and moderation
 
-14.1 You can **report** any profile, team, request, booking, chat message or listing in the app, giving a reason. You can also **block** any user. Blocked users cannot see or contact each other through the Service, except on a booking already made between them: that booking stays in place, the team still sees the goalie’s name on it, and the team can cancel it. Blocking someone closes any chat between you.
+14.1 You can **report** any profile, team, request, booking, chat message or listing in the app, giving a reason. You can also **block** any user. Blocked users cannot see or contact each other through the Service, except on a booking already made between them or a request the team had already sent the goalie. That booking stays in place, the team still sees the goalie’s name on it, and the team can cancel it. The goalie then sees only the team’s name, and only on a request that is still open or a game still to come. Blocking someone closes any chat between you.
 
 14.2 The Rent-A-Goalie team reviews reports. We may remove content (including chat messages), cancel requests or bookings, give a warning, or suspend or remove an account if we reasonably believe someone has broken these terms or the law, or put others at risk.
 
@@ -198,7 +198,7 @@ Rent-A-Goalie is run by **RENTAGOALIE LTD**, a company registered in England and
 14.6 **How we protect you from illegal content.** Illegal content is not allowed anywhere on the Service. Anyone can report it from the app, choosing “Illegal content” as the reason, or by emailing support@rentagoalie.co.uk. We check reports every day. To keep illegal content on the Service for as short a time as possible, we deal with it as follows:
 
 - **Terrorism content.** We take it down as soon as we know about it, remove the account, and report it to the police.
-- **Child sexual exploitation and abuse content.** Rent-A-Goalie is for adults only. Any such content, and any attempt to contact a child for sexual purposes, is taken down as soon as we know about it. We remove the account and report it to the police and the National Crime Agency.
+- **Child sexual exploitation and abuse content.** Rent-A-Goalie is for adults only. Any such content, and any attempt to contact a child for sexual purposes, is taken down as soon as we know about it. We remove the account and report it to the police and the National Crime Agency. We keep the material and the related account data for as long as the law requires.
 - **Other priority illegal content.** This includes threats, harassment, stalking, hate crimes, fraud, selling drugs or weapons, encouraging suicide or serious self-harm, and sharing intimate images without consent. We take it down as soon as we know about it, and may suspend or remove the account and report it to the police.
 
 14.7 **Intimate images.** If an intimate image of you has been shared on the Service without your consent, report it in the app, choosing “Intimate image shared without consent” as the reason, or email support@rentagoalie.co.uk. We will take it down within 48 hours of your report, and sooner where we can, and stop the account that shared it from sharing it again.
