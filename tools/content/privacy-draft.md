@@ -32,7 +32,7 @@ This policy covers the Rent-A-Goalie app and the website at rentagoalie.co.uk. I
 | --- | --- | --- |
 | Account details | Email address, password (stored encrypted), whether you are a goalie or a team, sign-in times | You |
 | Date of birth | Used only to check you are 18 or over. **We do not store it.** We keep only a record that you passed the check. | You, at sign-up |
-| Profile | Display name, profile or team photo, sport (ice or inline), playing level, your “About you” text | You |
+| Profile | Display name, sport (ice or inline), playing level, your “About you” text | You |
 | Location | Your postcode area (for example RG12, never your full postcode), travel distance, home rink, the rinks on requests, and the full postcode of any venue a team types in itself (shown to that team and to a goalie once booked) | You. We turn postcode areas into approximate map points to work out distances. We do not track your device’s live location. |
 | Activity | “I’m available” responses, requests, offers, bookings, cancellations and reasons, your pause and quiet-hours settings, and chat messages you send about a booked game | You and your use of the app |
 | Post-game check | A team’s answers after a game: whether the goalie turned up and whether they stayed the whole session. These answers are never shown to other users, but a session marked “did not turn up” is left out of the sessions-played count teams see. Late withdrawals: the booking, the time and the reason the goalie gave | Teams |
@@ -42,7 +42,7 @@ This policy covers the Rent-A-Goalie app and the website at rentagoalie.co.uk. I
 | Support messages | Anything you send to support@rentagoalie.co.uk | You |
 | Technical logs | IP address and error logs kept by our hosting and email providers for security | Automatically |
 
-We do not collect ID documents, payment details or special category data such as health information. Rent-A-Goalie is for adults only. We do not knowingly collect data from anyone under 18.
+We do not collect photos, ID documents, payment details or special category data such as health information. Rent-A-Goalie is for adults only. We do not knowingly collect data from anyone under 18.
 
 ### 3. Why we use it and our legal basis
 
@@ -68,8 +68,8 @@ We do not sell your data, use it for advertising, or make decisions about you by
 
 ### 4. What other users can see
 
-- **Teams see** a goalie’s display name, photo, playing level, their “About you” text and how many sessions they have played on Rent-A-Goalie (a session the team marked as “did not turn up” is not counted), when the goalie responds to their request. Teams never see a goalie’s home area. If a goalie gives a reason when withdrawing from a booking, the team sees it.
-- **Goalies see** a team’s name, photo and request details, including the rink or venue, date and time, only when the team has sent them a request or offer or booked them, or through a Locker room post shown to them. If a team blocks a goalie, that goalie can no longer see the team, except its name on a game already booked between them or a request the team had already sent them.
+- **Teams see** a goalie’s display name, playing level, their “About you” text and how many sessions they have played on Rent-A-Goalie (a session the team marked as “did not turn up” is not counted), when the goalie responds to their request. Teams never see a goalie’s home area. If a goalie gives a reason when withdrawing from a booking, the team sees it.
+- **Goalies see** a team’s name and request details, including the rink or venue, date and time, only when the team has sent them a request or offer or booked them, or through a Locker room post shown to them. If a team blocks a goalie, that goalie can no longer see the team, except its name on a game already booked between them or a request the team had already sent them.
 - **Only the Rent-A-Goalie team sees** a team’s answers after a game about whether the goalie turned up and stayed the whole session. They are never shown to other users, although a session marked “did not turn up” is not counted in the number of sessions played that teams see. There are no star ratings or reviews.
 - **Email addresses are never shown** to other users, except in the Locker room when both sides agree to share them. Chat messages about a booked game can be read only by the team and the goalie on that game. When a message is reported, the Rent-A-Goalie team can read the whole chat it is in, while the report is open, to deal with it.
 - If you report someone, we do not tell them who made the report.
@@ -81,8 +81,8 @@ We use trusted service providers to run Rent-A-Goalie. They act on our instructi
 
 | Provider | What they do | Where data is held |
 | --- | --- | --- |
-| Supabase | Database, sign-in and photo storage | European Union |
-| Resend | Sending sign-in and account emails, and emailing our support mailbox when a report is filed, and once a day while reports are still open. These emails say whether a goalie or a team made the report, what kind of thing was reported, the reason chosen and a report number. The daily email also lists, by number only, any photo file that could not be deleted. They contain no names, contact details, photos, notes or message text | European Union (Ireland) |
+| Supabase | Database and sign-in | European Union |
+| Resend | Sending sign-in and account emails, and emailing our support mailbox when a report is filed, and once a day while reports are still open. These emails say whether a goalie or a team made the report, what kind of thing was reported, the reason chosen and a report number. They contain no names, contact details, photos, notes or message text | European Union (Ireland) |
 | Expo | Delivering push notifications | United States |
 | Google (Firebase Cloud Messaging) and Apple (Push Notification service) | Delivering notifications to Android and Apple devices, and (Google only) storing the website launch list in Google Forms and Google Sheets. A chat notification includes the sender’s name and the start of the message (up to 120 characters), which also passes through Expo | United States and other countries |
 | GitHub Pages (GitHub) | Hosting the website rentagoalie.co.uk, and storing our encrypted nightly backups for 14 days | United States |
@@ -106,7 +106,6 @@ Some providers are based in, or can access data from, the United States or other
 | Push tokens | Removed when you sign out or the token stops working |
 | Reports and moderation records | Up to 2 years after the case closes, to keep users safe and prevent banned users from returning |
 | Child sexual abuse material we report to the National Crime Agency | The material and the related account data are kept for 1 year from the report, and the report number for 5 years, as the law requires |
-| A photo hidden by the Rent-A-Goalie team | Kept for up to 30 days where only the Rent-A-Goalie team can reach it, so it can be reported if needed, then deleted, unless it was reported to the police or the National Crime Agency |
 | Accounts that never finish sign-up | Deleted after 7 days |
 | A suspended account’s email address | Only a scrambled form, never the address itself. Kept while the suspension stands, even if the account is deleted, so the person can’t sign up again with that address. |
 | Support emails | Up to 2 years |
@@ -116,7 +115,7 @@ Some providers are based in, or can access data from, the United States or other
 
 You can delete your account at any time in the app, under your account settings, or by emailing support@rentagoalie.co.uk. Goalies can’t delete their account within 8 hours of a confirmed booking. If your account is suspended, you can still delete it, at any time. We then keep a scrambled form of your email address while the suspension stands (see section 7). If you think a suspension is wrong, email support@rentagoalie.co.uk.
 
-When you delete your account, we remove your email, profile, photo, location, push tokens and chat messages. Past sessions stay in the other user’s history, but your name is replaced with “Former member”. We may keep a limited record of reports and moderation decisions, as set out in section 7.
+When you delete your account, we remove your email, profile, location, push tokens and chat messages. Past sessions stay in the other user’s history, but your name is replaced with “Former member”. We may keep a limited record of reports and moderation decisions, as set out in section 7.
 
 ### 9. Your rights
 
